@@ -3,86 +3,366 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Velsera · Private Couples Intimacy App | Atelier 1005</title>
+  <title>Velsera · Private Date Night and Pillow Talk | Atelier 1005</title>
+  <meta name="description" content="Velsera by Atelier 1005 is a private, offline-first couples intimacy and pillow talk app for consenting adults (18+). 454 bilingual cards, Fate Wheel, safe word care, and zero cloud tracking." />
+  <meta name="theme-color" content="#240311" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Atelier 1005" />
+  <meta property="og:url" content="https://atelier1005.github.io/" />
+  <meta property="og:title" content="Velsera · Leave the Day at the Door" />
+  <meta property="og:description" content="A private, offline-first couples game and pillow talk ritual for two. 454 bilingual prompts, Fate Wheel, and unhurried aftercare with zero cloud tracking." />
+  <meta property="og:image" content="https://atelier1005.github.io/og-velsera.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Velsera by Atelier 1005 — Private Date Night and Pillow Talk" />
+
+  <!-- Twitter / X Large Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@Atelier1005" />
+  <meta name="twitter:title" content="Velsera · Leave the Day at the Door" />
+  <meta name="twitter:description" content="Try 3 bilingual pillow talk cards live. 454 prompts, Fate Wheel, and 100% offline privacy for two." />
+  <meta name="twitter:image" content="https://atelier1005.github.io/og-velsera.jpg" />
+
   <style>
     :root {
       --bg-top: #4a0620;
       --bg-mid: #240311;
       --bg-bot: #100108;
       --card: rgba(255, 255, 255, 0.045);
+      --card-strong: rgba(255, 255, 255, 0.068);
       --border: rgba(255, 204, 215, 0.18);
+      --border-gold: rgba(241, 200, 122, 0.34);
       --text: #fff3f7;
       --muted: #d8b5c2;
+      --soft: rgba(216, 181, 194, 0.72);
       --accent: #e62e62;
+      --accent-hover: #f23d72;
       --gold: #f1c87a;
     }
+
     * { box-sizing: border-box; }
+
     body {
       margin: 0;
       min-height: 100vh;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Helvetica Neue", sans-serif;
       color: var(--text);
-      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 45%, var(--bg-bot) 100%);
+      background:
+        radial-gradient(circle at 50% 0%, rgba(230, 46, 98, 0.16) 0%, transparent 48%),
+        linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 44%, var(--bg-bot) 100%);
       display: flex;
       justify-content: center;
-      padding: 40px 20px 64px;
+      padding: 36px 20px 64px;
+      -webkit-font-smoothing: antialiased;
     }
-    .wrap { width: 100%; max-width: 680px; }
+
+    .wrap {
+      width: 100%;
+      max-width: 720px;
+    }
+
     .topbar {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 40px;
+      margin-bottom: 36px;
     }
+
     .brand {
-      font-size: 13px;
-      letter-spacing: 3px;
+      font-size: 12px;
+      letter-spacing: 3.2px;
       text-transform: uppercase;
       color: #ffccd7;
       font-weight: 700;
     }
+
     .lang-btn {
       background: var(--card);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 6px 14px;
+      padding: 7px 15px;
       border-radius: 999px;
       font-size: 12px;
+      letter-spacing: 0.4px;
       cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
     }
+
+    .lang-btn:hover {
+      border-color: rgba(255, 204, 215, 0.42);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
     .hero {
       text-align: center;
-      margin-bottom: 36px;
+      margin-bottom: 30px;
     }
+
     .badge {
       display: inline-block;
-      padding: 5px 12px;
+      padding: 5px 14px;
       border-radius: 999px;
-      background: rgba(230, 46, 98, 0.18);
-      border: 1px solid rgba(255, 204, 215, 0.25);
+      background: rgba(230, 46, 98, 0.16);
+      border: 1px solid rgba(255, 204, 215, 0.26);
       color: #ffccd7;
       font-size: 11px;
-      letter-spacing: 1.5px;
-      margin-bottom: 14px;
+      letter-spacing: 1.6px;
+      margin-bottom: 16px;
     }
+
     h1 {
       margin: 0 0 12px;
-      font-size: 34px;
+      font-size: clamp(30px, 5vw, 40px);
       font-weight: 700;
-      letter-spacing: 0.5px;
+      letter-spacing: 0.4px;
+      line-height: 1.18;
     }
+
     .lead {
       color: var(--muted);
       font-size: 15px;
-      line-height: 1.7;
-      max-width: 520px;
+      line-height: 1.72;
+      max-width: 560px;
       margin: 0 auto;
     }
+
+    /* Interactive 3-Card Velvet Demo */
+    .demo-shell {
+      position: relative;
+      margin: 28px 0 24px;
+      padding: 26px 24px 22px;
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(241, 200, 122, 0.09) 0%, transparent 62%),
+        linear-gradient(160deg, rgba(255, 255, 255, 0.06) 0%, rgba(16, 1, 8, 0.48) 100%);
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.42);
+    }
+
+    .demo-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .demo-kicker {
+      font-size: 11px;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .dots {
+      display: flex;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(255, 204, 215, 0.24);
+      transition: all 0.25s ease;
+    }
+
+    .dot.active {
+      width: 22px;
+      background: var(--gold);
+    }
+
+    .demo-stage {
+      min-height: 162px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      padding: 10px 6px 14px;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .demo-stage.fading {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    .demo-question {
+      font-family: Georgia, "Times New Roman", "Songti SC", "STSong", serif;
+      font-size: clamp(20px, 3.4vw, 25px);
+      line-height: 1.5;
+      color: var(--text);
+      margin: 0 0 14px;
+      font-weight: 500;
+    }
+
+    .demo-hint {
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--muted);
+      margin: 0 auto;
+      max-width: 480px;
+    }
+
+    .demo-actions {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .btn-primary {
+      appearance: none;
+      border: none;
+      border-radius: 999px;
+      padding: 11px 22px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #ffffff;
+      background: linear-gradient(135deg, #e62e62 0%, #b7194b 100%);
+      box-shadow: 0 8px 24px rgba(230, 46, 98, 0.32);
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      background: linear-gradient(135deg, #f23d72 0%, #c61d52 100%);
+      box-shadow: 0 10px 28px rgba(230, 46, 98, 0.42);
+    }
+
+    .btn-secondary {
+      appearance: none;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 10px 18px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.045);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .btn-secondary:hover {
+      border-color: rgba(241, 200, 122, 0.5);
+      background: rgba(255, 255, 255, 0.09);
+    }
+
+    .demo-footnote {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 204, 215, 0.12);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--soft);
+    }
+
+    /* Value Pillars + Store Strip */
+    .pillars {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin: 0 0 24px;
+    }
+
+    .pillar {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 14px 13px;
+      text-align: center;
+    }
+
+    .pillar-num {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .pillar-label {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .launch-panel {
+      background: var(--card-strong);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .launch-title {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 0 0 6px;
+    }
+
+    .launch-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 16px;
+      line-height: 1.6;
+    }
+
+    .store-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .store-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 204, 215, 0.22);
+      background: rgba(16, 1, 8, 0.42);
+      color: var(--muted);
+    }
+
+    .store-pill .dot-live {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--gold);
+    }
+
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--soft);
+      margin: 0 0 12px 4px;
+    }
+
     .grid {
       display: grid;
-      gap: 14px;
-      margin-top: 28px;
+      gap: 12px;
     }
+
     a.card {
       display: flex;
       justify-content: space-between;
@@ -92,28 +372,41 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 18px;
-      padding: 18px 20px;
-      transition: border-color 0.2s, background 0.2s;
+      padding: 17px 20px;
+      transition: border-color 0.2s, background 0.2s, transform 0.16s;
     }
+
     a.card:hover {
       border-color: rgba(255, 204, 215, 0.42);
-      background: rgba(255, 255, 255, 0.07);
+      background: rgba(255, 255, 255, 0.075);
+      transform: translateY(-1px);
     }
-    .card-title { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
-    .card-desc { font-size: 13px; color: var(--muted); }
+
+    .card-title { font-size: 15.5px; font-weight: 600; margin-bottom: 4px; }
+    .card-desc { font-size: 13px; color: var(--muted); line-height: 1.5; }
     .arrow { color: var(--gold); font-size: 18px; margin-left: 12px; }
+
     footer {
-      margin-top: 44px;
+      margin-top: 40px;
       text-align: center;
       font-size: 12px;
       color: rgba(216, 181, 194, 0.65);
+      line-height: 1.7;
     }
+
     [data-lang="zh"] { display: none; }
     body.zh [data-lang="en"] { display: none; }
     body.zh [data-lang="zh"] { display: block; }
     body.zh span[data-lang="zh"] { display: inline; }
     span[data-lang="en"] { display: inline; }
     body.zh span[data-lang="en"] { display: none; }
+
+    @media (max-width: 580px) {
+      body { padding: 26px 15px 52px; }
+      .demo-shell { padding: 20px 18px 18px; }
+      .pillars { grid-template-columns: 1fr; }
+      .demo-footnote { justify-content: center; text-align: center; }
+    }
   </style>
 </head>
 <body>
@@ -130,12 +423,103 @@
         <span data-lang="zh">把白天的喧嚣关在门外</span>
       </h1>
       <p class="lead" data-lang="en">
-        Velsera by Atelier 1005 is a private, offline-first intimacy companion designed for consenting adult couples. Explore guided closeness, honest pillow talk, safe word care, and unhurried aftercare with zero cloud tracking.
+        Velsera by Atelier 1005 is a private, offline-first intimacy companion for consenting adult couples. Slow down with guided warmth, honest pillow talk, safe word care, and unhurried aftercare with zero cloud tracking.
       </p>
       <p class="lead" data-lang="zh">
-        《绯暮 · Velsera》（Atelier 1005 出品）是一款专为 18+ 成年伴侣设计的离线私密亲密升温应用。通过循序渐进的互动引导、走心枕边私语、安全词守护与温存夜灯，把每一个夜晚真正留给彼此——所有私密记录仅保存在你的手机本地。
+        《绯暮 · Velsera》（Atelier 1005 出品）是一款专为 18+ 成年伴侣设计的离线私密升温应用。通过循序渐进的互动引导、走心枕边私语、安全词守护与温存夜灯，把每一个夜晚真正留给彼此，所有私密记录仅保存在手机本地。
       </p>
     </section>
+
+    <!-- Interactive 3-Card Live Preview -->
+    <section class="demo-shell" aria-label="Interactive Pillow Talk Preview">
+      <div class="demo-header">
+        <div class="demo-kicker" id="cardCounter">PILLOW TALK PREVIEW · 01 / 03</div>
+        <div class="dots" aria-hidden="true">
+          <span class="dot active" id="dot0"></span>
+          <span class="dot" id="dot1"></span>
+          <span class="dot" id="dot2"></span>
+        </div>
+      </div>
+
+      <div class="demo-stage" id="demoStage">
+        <p class="demo-question" id="cardQuestion"></p>
+        <p class="demo-hint" id="cardHint"></p>
+      </div>
+
+      <div class="demo-actions">
+        <button class="btn-primary" id="nextCardBtn" type="button">
+          <span data-lang="en">Draw Next Card &rarr;</span>
+          <span data-lang="zh">抽下一张卡 &rarr;</span>
+        </button>
+        <button class="btn-secondary" id="copyCardBtn" type="button">
+          <span data-lang="en" id="copyLabelEn">Copy to Send Partner</span>
+          <span data-lang="zh" id="copyLabelZh">复制发给 TA</span>
+        </button>
+      </div>
+
+      <div class="demo-footnote">
+        <span>
+          <span data-lang="en">3-card live sample from our 454 bilingual prompt library</span>
+          <span data-lang="zh">全库 454 张中英双语互动卡中的 3 张精选试玩</span>
+        </span>
+        <span>
+          <span data-lang="en">No account · 100% offline</span>
+          <span data-lang="zh">无需注册 · 纯本地离线</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- Value Pillars -->
+    <section class="pillars">
+      <div class="pillar">
+        <div class="pillar-num">454</div>
+        <div class="pillar-label">
+          <span data-lang="en">Bilingual Fate Wheel and Pillow Talk cards</span>
+          <span data-lang="zh">中英双语微醺转盘与枕边私语题库</span>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">100%</div>
+        <div class="pillar-label">
+          <span data-lang="en">On-device privacy with zero cloud accounts</span>
+          <span data-lang="zh">纯本地加密存储，零云端账号追踪</span>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">4 Stages</div>
+        <div class="pillar-label">
+          <span data-lang="en">From gentle warmth to safe-word aftercare</span>
+          <span data-lang="zh">从初见破冰到安全词温存夜灯闭环</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store Release & X Follow CTA -->
+    <section class="launch-panel">
+      <h2 class="launch-title">
+        <span data-lang="en">Launching Soon on iOS and Android</span>
+        <span data-lang="zh">即将登陆 App Store 与 Google Play</span>
+      </h2>
+      <p class="launch-sub" data-lang="en">
+        Follow Atelier 1005 on X for nightly pillow talk cards and our official App Store and Google Play release drop.
+      </p>
+      <p class="launch-sub" data-lang="zh">
+        关注我们的官方 X 账号获取每日精选枕边私语卡片，以及双端正式上架的第一时间通知。
+      </p>
+      <div class="store-row">
+        <span class="store-pill"><span class="dot-live"></span>App Store · Coming Soon</span>
+        <span class="store-pill"><span class="dot-live"></span>Google Play · Coming Soon</span>
+        <a class="btn-secondary" href="https://x.com/Atelier1005" target="_blank" rel="noopener noreferrer">
+          <span data-lang="en">Follow @Atelier1005 on X &rarr;</span>
+          <span data-lang="zh">关注 X · @Atelier1005 &rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <div class="section-label">
+      <span data-lang="en">Trust, Privacy and Support</span>
+      <span data-lang="zh">隐私协议与帮助中心</span>
+    </div>
 
     <section class="grid">
       <a class="card" href="./privacy.html">
@@ -182,16 +566,100 @@
     </section>
 
     <footer>
-      &copy; 2026 Atelier 1005 · Velsera. For consenting adults (18+) only.
+      &copy; 2026 Atelier 1005 · Velsera. For consenting adults (18+) only.<br />
+      Contact: atelier1005.studio@gmail.com
     </footer>
   </main>
 
   <script>
-    const btn = document.getElementById('langToggle');
+    const SAMPLE_CARDS = [
+      {
+        en: 'Be honest with me. What exact second did you fall for me, and what crossed your mind?',
+        zh: '说实话，第一次对我动心是哪一秒？当时你心里偷偷想了什么？',
+        hintEn: 'Keep eye contact, no dodging, and seal the answer with a slow kiss.',
+        hintZh: '看着对方眼睛回答，不许敷衍，说完给对方一个轻吻。'
+      },
+      {
+        en: 'What little habit of mine makes you want to pull me in and kiss me out of nowhere?',
+        zh: '我身上哪一个平时不经意的小动作，最容易让你突然想亲我？',
+        hintEn: 'Show them exactly what you mean while you tell them.',
+        hintZh: '一边说，一边把刚才提到的动作现场示范或轻碰一下。'
+      },
+      {
+        en: 'If tomorrow morning did not exist, what are the top three things you would want us doing tonight?',
+        zh: '如果今晚不用顾虑明天早起，你最想拉着我在房间里做哪三件事？',
+        hintEn: 'Start sweet and end a little bold.',
+        hintZh: '从温柔说到心动，顺序由你定。'
+      }
+    ];
+
+    let cardIndex = 0;
+    const stage = document.getElementById('demoStage');
+    const qEl = document.getElementById('cardQuestion');
+    const hEl = document.getElementById('cardHint');
+    const counterEl = document.getElementById('cardCounter');
+    const dots = [
+      document.getElementById('dot0'),
+      document.getElementById('dot1'),
+      document.getElementById('dot2')
+    ];
+
+    function isZh() {
+      return document.body.classList.contains('zh');
+    }
+
+    function renderCard() {
+      const card = SAMPLE_CARDS[cardIndex];
+      const zh = isZh();
+      qEl.textContent = zh ? card.zh : card.en;
+      hEl.textContent = zh ? card.hintZh : card.hintEn;
+      const num = String(cardIndex + 1).padStart(2, '0');
+      counterEl.textContent = zh
+        ? '枕边私语试玩 · ' + num + ' / 03'
+        : 'PILLOW TALK PREVIEW · ' + num + ' / 03';
+      dots.forEach((d, idx) => d.classList.toggle('active', idx === cardIndex));
+    }
+
+    function transitionToNext() {
+      stage.classList.add('fading');
+      setTimeout(() => {
+        cardIndex = (cardIndex + 1) % SAMPLE_CARDS.length;
+        renderCard();
+        stage.classList.remove('fading');
+      }, 190);
+    }
+
     if (navigator.language && navigator.language.toLowerCase().startsWith('zh')) {
       document.body.classList.add('zh');
     }
-    btn.addEventListener('click', () => document.body.classList.toggle('zh'));
+    renderCard();
+
+    document.getElementById('langToggle').addEventListener('click', () => {
+      document.body.classList.toggle('zh');
+      renderCard();
+    });
+
+    document.getElementById('nextCardBtn').addEventListener('click', transitionToNext);
+
+    document.getElementById('copyCardBtn').addEventListener('click', async () => {
+      const card = SAMPLE_CARDS[cardIndex];
+      const zh = isZh();
+      const text = (zh ? card.zh : card.en) + '\n\n— Velsera · https://atelier1005.github.io/';
+      const enSpan = document.getElementById('copyLabelEn');
+      const zhSpan = document.getElementById('copyLabelZh');
+      try {
+        await navigator.clipboard.writeText(text);
+        enSpan.textContent = 'Copied!';
+        zhSpan.textContent = '已复制，去发给 TA';
+        setTimeout(() => {
+          enSpan.textContent = 'Copy to Send Partner';
+          zhSpan.textContent = '复制发给 TA';
+        }, 1800);
+      } catch (e) {
+        enSpan.textContent = 'Select text to copy';
+        zhSpan.textContent = '请长按题目复制';
+      }
+    });
   </script>
 </body>
 </html>
