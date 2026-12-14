@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support and FAQ · Velsera | Atelier 1005</title>
+  <style>
+    :root {
+      --bg-top: #44051d;
+      --bg-bot: #100108;
+      --card: rgba(255, 255, 255, 0.045);
+      --border: rgba(255, 204, 215, 0.16);
+      --text: #fff3f7;
+      --muted: #d8b5c2;
+      --accent: #ff9ab5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Helvetica Neue", sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bot) 60%);
+      display: flex;
+      justify-content: center;
+      padding: 32px 20px 64px;
+      line-height: 1.75;
+    }
+    .wrap { width: 100%; max-width: 720px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+    .back { color: var(--accent); text-decoration: none; font-size: 13px; }
+    .lang-btn {
+      background: var(--card); border: 1px solid var(--border); color: var(--text);
+      padding: 6px 14px; border-radius: 999px; font-size: 12px; cursor: pointer;
+    }
+    article {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 26px;
+    }
+    h1 { margin: 0 0 12px; font-size: 26px; }
+    h2 { font-size: 16px; color: #ffccd7; margin: 22px 0 6px; }
+    p { font-size: 14px; color: #f3dfe6; margin: 0 0 10px; }
+    .contact-box {
+      margin-top: 24px;
+      padding: 16px 18px;
+      border-radius: 14px;
+      background: rgba(230, 46, 98, 0.14);
+      border: 1px solid rgba(255, 204, 215, 0.24);
+    }
+    [data-lang="zh"] { display: none; }
+    body.zh [data-lang="en"] { display: none; }
+    body.zh [data-lang="zh"] { display: block; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <a class="back" href="./index.html">&larr; Velsera · Atelier 1005</a>
+      <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
+    </div>
+
+    <article data-lang="en">
+      <h1>Support and FAQ</h1>
+
+      <h2>How do I restore my VIP purchase on a new phone?</h2>
+      <p>Make sure you are signed in with the same Apple ID or Google Play account, open Velsera, tap the VIP banner in Settings, and tap <strong>Restore Purchases</strong>.</p>
+
+      <h2>Does Velsera work offline?</h2>
+      <p>Yes. All cards, pillow talk prompts, preferences, and your private Wish Box work 100% offline with zero internet required.</p>
+
+      <h2>How does the Safe Word emergency pause work?</h2>
+      <p>Set a Safe Word from the home screen or Settings. During deeper stages (Stage 3 and Stage 4), your Safe Word badge stays visible at the top. Press and hold it anytime to pause immediately and move straight into quiet Aftercare.</p>
+
+      <h2>How do I reset my preferences or erase my Wish Box?</h2>
+      <p>Open <strong>Settings &rarr; Membership and Safety</strong>. You can reset your names, kinks, toys, safe word, and guides without losing your Wish Box, or clear your Wish Box separately.</p>
+
+      <div class="contact-box">
+        <strong>Need more help?</strong><br />
+        Email Atelier 1005 at <a href="mailto:atelier1005.studio@gmail.com" style="color:#ff9ab5;"><strong>atelier1005.studio@gmail.com</strong></a> and include your device model and iOS/Android version. We reply within 48 hours.
+      </div>
+    </article>
+
+    <article data-lang="zh">
+      <h1>帮助与支持 (FAQ)</h1>
+
+      <h2>换了新手机如何恢复已购买的 VIP 会员？</h2>
+      <p>请确认手机登录了购买时使用的同一个 Apple ID 或 Google Play 账号，打开《绯暮 · Velsera》进入「设置」点击 VIP 横幅，选择<strong>「恢复购买」</strong>即可立即生效。</p>
+
+      <h2>没有网络或开启飞行模式也能玩吗？</h2>
+      <p>可以。全部互动卡片、枕边私语题库、个人偏好与私密心愿盒均 100% 本地离线运行，无需联网。</p>
+
+      <h2>安全词紧急暂停怎么触发？</h2>
+      <p>在大厅或设置页约定安全词后，进入阶段 3（深情交融）与阶段 4（终极释放）时，安全词小盾牌会常驻顶栏。随时<strong>长按安全词</strong>即可立刻暂停并一键步入安宁温存夜灯。</p>
+
+      <h2>如何重置设置或清空私密心愿盒？</h2>
+      <p>进入 <strong>设置 &rarr; 会员与安全</strong>，可分别点击「重置偏好与引导」（保留心愿盒与会员）或「清空私密心愿盒」（仅清空自定义内容）。</p>
+
+      <div class="contact-box">
+        <strong>仍有问题需要协助？</strong><br />
+        请发送邮件至 Atelier 1005 支持邮箱：<a href="mailto:atelier1005.studio@gmail.com" style="color:#ff9ab5;"><strong>atelier1005.studio@gmail.com</strong></a>（附上机型与系统版本），我们将在 48 小时内回复。
+      </div>
+    </article>
+  </main>
+
+  <script>
+    const btn = document.getElementById('langToggle');
+    if (navigator.language && navigator.language.toLowerCase().startsWith('zh')) {
+      document.body.classList.add('zh');
+    }
+    btn.addEventListener('click', () => document.body.classList.toggle('zh'));
+  </script>
+</body>
+</html>

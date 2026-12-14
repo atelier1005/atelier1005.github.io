@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velsera · Private Couples Intimacy App | Atelier 1005</title>
+  <style>
+    :root {
+      --bg-top: #4a0620;
+      --bg-mid: #240311;
+      --bg-bot: #100108;
+      --card: rgba(255, 255, 255, 0.045);
+      --border: rgba(255, 204, 215, 0.18);
+      --text: #fff3f7;
+      --muted: #d8b5c2;
+      --accent: #e62e62;
+      --gold: #f1c87a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Helvetica Neue", sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 45%, var(--bg-bot) 100%);
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px 64px;
+    }
+    .wrap { width: 100%; max-width: 680px; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+    .brand {
+      font-size: 13px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #ffccd7;
+      font-weight: 700;
+    }
+    .lang-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(230, 46, 98, 0.18);
+      border: 1px solid rgba(255, 204, 215, 0.25);
+      color: #ffccd7;
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.7;
+      max-width: 520px;
+      margin: 0 auto;
+    }
+    .grid {
+      display: grid;
+      gap: 14px;
+      margin-top: 28px;
+    }
+    a.card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    a.card:hover {
+      border-color: rgba(255, 204, 215, 0.42);
+      background: rgba(255, 255, 255, 0.07);
+    }
+    .card-title { font-size: 16px; font-weight: 600; margin-bottom: 4px; }
+    .card-desc { font-size: 13px; color: var(--muted); }
+    .arrow { color: var(--gold); font-size: 18px; margin-left: 12px; }
+    footer {
+      margin-top: 44px;
+      text-align: center;
+      font-size: 12px;
+      color: rgba(216, 181, 194, 0.65);
+    }
+    [data-lang="zh"] { display: none; }
+    body.zh [data-lang="en"] { display: none; }
+    body.zh [data-lang="zh"] { display: block; }
+    body.zh span[data-lang="zh"] { display: inline; }
+    span[data-lang="en"] { display: inline; }
+    body.zh span[data-lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand">VELSERA · ATELIER 1005</div>
+      <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
+    </header>
+
+    <section class="hero">
+      <div class="badge">18+ CONSENSUAL COUPLES EXPERIENCE</div>
+      <h1>
+        <span data-lang="en">Leave the Day at the Door</span>
+        <span data-lang="zh">把白天的喧嚣关在门外</span>
+      </h1>
+      <p class="lead" data-lang="en">
+        Velsera by Atelier 1005 is a private, offline-first intimacy companion designed for consenting adult couples. Explore guided closeness, honest pillow talk, safe word care, and unhurried aftercare with zero cloud tracking.
+      </p>
+      <p class="lead" data-lang="zh">
+        《绯暮 · Velsera》（Atelier 1005 出品）是一款专为 18+ 成年伴侣设计的离线私密亲密升温应用。通过循序渐进的互动引导、走心枕边私语、安全词守护与温存夜灯，把每一个夜晚真正留给彼此——所有私密记录仅保存在你的手机本地。
+      </p>
+    </section>
+
+    <section class="grid">
+      <a class="card" href="./privacy.html">
+        <div>
+          <div class="card-title">
+            <span data-lang="en">Privacy Policy</span>
+            <span data-lang="zh">隐私政策</span>
+          </div>
+          <div class="card-desc">
+            <span data-lang="en">100% on-device storage for names, preferences, and private wishes</span>
+            <span data-lang="zh">爱称、偏好与私密心愿 100% 本地保存，不上传云端</span>
+          </div>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <a class="card" href="./terms.html">
+        <div>
+          <div class="card-title">
+            <span data-lang="en">Terms of Use and EULA</span>
+            <span data-lang="zh">使用条款与最终用户许可协议</span>
+          </div>
+          <div class="card-desc">
+            <span data-lang="en">Adults-only (18+) consent rules and App Store / Google Play billing terms</span>
+            <span data-lang="zh">18+ 自愿体验约定、安全词原则与订阅管理说明</span>
+          </div>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+
+      <a class="card" href="./support.html">
+        <div>
+          <div class="card-title">
+            <span data-lang="en">Support and FAQ</span>
+            <span data-lang="zh">帮助与支持</span>
+          </div>
+          <div class="card-desc">
+            <span data-lang="en">Restore purchases, offline play, local data reset, and contact</span>
+            <span data-lang="zh">恢复购买、离线使用、本地数据清空与联系我们</span>
+          </div>
+        </div>
+        <span class="arrow">&rarr;</span>
+      </a>
+    </section>
+
+    <footer>
+      &copy; 2026 Atelier 1005 · Velsera. For consenting adults (18+) only.
+    </footer>
+  </main>
+
+  <script>
+    const btn = document.getElementById('langToggle');
+    if (navigator.language && navigator.language.toLowerCase().startsWith('zh')) {
+      document.body.classList.add('zh');
+    }
+    btn.addEventListener('click', () => document.body.classList.toggle('zh'));
+  </script>
+</body>
+</html>
