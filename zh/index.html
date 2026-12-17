@@ -14,6 +14,26 @@
   <link rel="alternate" hreflang="en" href="https://atelier1005.github.io/" />
   <link rel="alternate" hreflang="x-default" href="https://atelier1005.github.io/" />
 
+  <!-- 双向系统语言自适应：非中文真人访客自动跳转英文页（放行所有搜索/AI/社媒爬虫，尊重 ?lang=zh 手动切换） -->
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        if (params.get('lang') === 'zh') {
+          sessionStorage.setItem('atelier_lang_override', 'zh');
+          return;
+        }
+        if (sessionStorage.getItem('atelier_lang_override') === 'zh') return;
+        var primaryLang = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+        var navLang = String(primaryLang).toLowerCase();
+        var isBot = /bot|crawl|spider|slurp|chatgpt|gptbot|oai-searchbot|perplexity|claude|anthropic|bingpreview|google-inspectiontool|facebookexternalhit|twitterbot|applebot|baiduspider|sogou|yisouspider|bytespider/i.test(navigator.userAgent || '');
+        if (!isBot && navLang && navLang.indexOf('zh') !== 0) {
+          window.location.replace('../');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
   <!-- Open Graph / Social Sharing (纯中文，零英文品牌混杂) -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="zh_CN" />

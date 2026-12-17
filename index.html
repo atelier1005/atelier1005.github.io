@@ -14,7 +14,7 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://atelier1005.github.io/zh/" />
   <link rel="alternate" hreflang="x-default" href="https://atelier1005.github.io/" />
 
-  <!-- Smart client-side routing for Chinese human visitors (respects ?lang=en override, leaves search/AI bots on pure English) -->
+  <!-- Smart two-way client-side routing for human visitors (respects ?lang=en override, leaves search/AI/social bots on pure English) -->
   <script>
     (function () {
       try {
@@ -24,8 +24,9 @@
           return;
         }
         if (sessionStorage.getItem('atelier_lang_override') === 'en') return;
-        var navLang = (navigator.language || '').toLowerCase();
-        var isBot = /bot|crawl|spider|slurp|chatgpt|gptbot|perplexity|claude|bingpreview/i.test(navigator.userAgent || '');
+        var primaryLang = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+        var navLang = String(primaryLang).toLowerCase();
+        var isBot = /bot|crawl|spider|slurp|chatgpt|gptbot|oai-searchbot|perplexity|claude|anthropic|bingpreview|google-inspectiontool|facebookexternalhit|twitterbot|applebot|bytespider/i.test(navigator.userAgent || '');
         if (!isBot && navLang.indexOf('zh') === 0) {
           window.location.replace('./zh/');
         }
@@ -497,7 +498,7 @@
   <main class="wrap">
     <header class="topbar">
       <div class="brand">VELSERA · ATELIER 1005</div>
-      <a class="lang-link" href="./zh/">简体中文</a>
+      <a class="lang-link" href="./zh/?lang=zh">简体中文</a>
     </header>
 
     <section class="hero">
