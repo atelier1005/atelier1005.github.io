@@ -3,42 +3,172 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Velsera · Private Date Night and Pillow Talk | Atelier 1005</title>
-  <meta name="description" content="Velsera by Atelier 1005 is a private, offline-first couples intimacy and pillow talk app for consenting adults (18+). 454 bilingual cards, Fate Wheel, safe word care, and zero cloud tracking." />
+  <title>Velsera: Couples Game · Private Date Night and Pillow Talk | Atelier 1005</title>
+  <meta name="description" content="Velsera by Atelier 1005 is a private, 100% offline couples game and pillow talk app for consenting adults (18+). 454 prompts, Fate Wheel, safe word care, and an optional one-time Lifetime purchase with zero cloud tracking." />
   <meta name="theme-color" content="#240311" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Canonical & Strict hreflang Isolation -->
+  <link rel="canonical" href="https://atelier1005.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://atelier1005.github.io/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://atelier1005.github.io/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://atelier1005.github.io/" />
+
+  <!-- Smart client-side routing for Chinese human visitors (respects ?lang=en override, leaves search/AI bots on pure English) -->
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        if (params.get('lang') === 'en') {
+          sessionStorage.setItem('atelier_lang_override', 'en');
+          return;
+        }
+        if (sessionStorage.getItem('atelier_lang_override') === 'en') return;
+        var navLang = (navigator.language || '').toLowerCase();
+        var isBot = /bot|crawl|spider|slurp|chatgpt|gptbot|perplexity|claude|bingpreview/i.test(navigator.userAgent || '');
+        if (!isBot && navLang.indexOf('zh') === 0) {
+          window.location.replace('./zh/');
+        }
+      } catch (e) {}
+    })();
+  </script>
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Atelier 1005" />
   <meta property="og:url" content="https://atelier1005.github.io/" />
-  <meta property="og:title" content="Velsera · Leave the Day at the Door" />
-  <meta property="og:description" content="A private, offline-first couples game and pillow talk ritual for two. 454 bilingual prompts, Fate Wheel, and unhurried aftercare with zero cloud tracking." />
+  <meta property="og:title" content="Velsera: Couples Game · Private Date Night and Pillow Talk" />
+  <meta property="og:description" content="A 100% offline, zero-account couples game and pillow talk ritual for two. 454 prompts, Fate Wheel, safe word aftercare, and an optional one-time Lifetime unlock." />
   <meta property="og:image" content="https://atelier1005.github.io/og-velsera.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Velsera by Atelier 1005 — Private Date Night and Pillow Talk" />
+  <meta property="og:image:alt" content="Velsera Couples Game by Atelier 1005" />
 
   <!-- Twitter / X Large Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@Atelier1005" />
-  <meta name="twitter:title" content="Velsera · Leave the Day at the Door" />
-  <meta name="twitter:description" content="Try 3 bilingual pillow talk cards live. 454 prompts, Fate Wheel, and 100% offline privacy for two." />
+  <meta name="twitter:title" content="Velsera: Couples Game · Leave the Day at the Door" />
+  <meta name="twitter:description" content="Try 3 pillow talk cards live. 454 prompts, Fate Wheel, built-in safe word, and 100% offline privacy for consenting adult couples." />
   <meta name="twitter:image" content="https://atelier1005.github.io/og-velsera.jpg" />
+
+  <!-- GEO Structured Data: SoftwareApplication + FAQPage (100% Pure English) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Velsera: Couples Game",
+        "alternateName": "Velsera",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "iOS 16.4+, Android 7.0+",
+        "inLanguage": "en",
+        "url": "https://atelier1005.github.io/",
+        "image": "https://atelier1005.github.io/og-velsera.jpg",
+        "description": "Velsera by Atelier 1005 is a private, 100% offline-first couples game and pillow talk app for consenting adults (18+). It features a 4-stage Fate Wheel, 112 conversational pillow talk questions, inclusive M/F, M/M, and F/F pairing support, a built-in Safe Word emergency pause, and guided Aftercare with zero cloud accounts or tracking.",
+        "author": {
+          "@type": "Organization",
+          "name": "Atelier 1005",
+          "url": "https://atelier1005.github.io/",
+          "email": "atelier1005.studio@gmail.com"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Starter Experience (Stages 1 and 2 + Aftercare)",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Lifetime VIP (One-Time Purchase, No Subscription)",
+            "price": "39.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Annual VIP Plan",
+            "price": "24.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Weekly Pass",
+            "price": "4.99",
+            "priceCurrency": "USD"
+          }
+        ],
+        "featureList": [
+          "454 curated prompts across Fate Wheel and Pillow Talk",
+          "100% offline on-device privacy with zero accounts and zero ads",
+          "One-time Lifetime purchase option with no recurring subscription",
+          "Built-in Safe Word one-tap pause and guided Aftercare mode",
+          "Inclusive pairing support for M/F, M/M, and F/F couples"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What makes Velsera different from other couples game apps?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Velsera is built for unhurried, private evenings rather than noisy party prompts. It combines a 4-stage Fate Wheel and 112 conversational Pillow Talk questions with built-in Safe Word protection, guided Aftercare, and 100% offline on-device privacy with zero user accounts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Velsera offer a one-time purchase without a recurring subscription?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Alongside optional Annual ($24.99/yr) and Weekly ($4.99/wk) plans, Velsera offers a one-time Lifetime VIP unlock ($39.99) that opens all four stages, preference decks, and future updates permanently with zero recurring bills."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Velsera work offline without creating an account or uploading private data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Velsera is 100% offline-first and requires no sign-up, email, or cloud pairing. Partner nicknames, preference filters, safe words, and custom Wish Box prompts stay strictly inside your phone storage and can be cleared anytime."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Velsera inclusive for M/F, M/M, and F/F couples?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every prompt in Velsera adapts naturally to your chosen couple pairing (male/female, male/male, or female/female) and your custom partner nicknames."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do the Safe Word and Aftercare features work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Couples can agree on a shared safe word inside the app. Holding the Safe Word guard immediately pauses the current round, hides the card permanently, and lets you transition into a calm, warm Aftercare screen that is always free for every user."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <style>
     :root {
       --bg-top: #4a0620;
       --bg-mid: #240311;
       --bg-bot: #100108;
-      --card: rgba(255, 255, 255, 0.045);
-      --card-strong: rgba(255, 255, 255, 0.068);
-      --border: rgba(255, 204, 215, 0.18);
-      --border-gold: rgba(241, 200, 122, 0.34);
-      --text: #fff3f7;
-      --muted: #d8b5c2;
-      --soft: rgba(216, 181, 194, 0.72);
+      --card: rgba(255, 255, 255, 0.048);
+      --card-strong: rgba(255, 255, 255, 0.072);
+      --border: rgba(255, 204, 215, 0.2);
+      --border-gold: rgba(241, 200, 122, 0.36);
+      --text: #fff4f7;
+      --muted: #e6cbd5;
+      --soft: rgba(230, 203, 213, 0.78);
       --accent: #e62e62;
-      --accent-hover: #f23d72;
       --gold: #f1c87a;
     }
 
@@ -47,7 +177,7 @@
     body {
       margin: 0;
       min-height: 100vh;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Helvetica Neue", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", sans-serif;
       color: var(--text);
       background:
         radial-gradient(circle at 50% 0%, rgba(230, 46, 98, 0.16) 0%, transparent 48%),
@@ -58,10 +188,7 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    .wrap {
-      width: 100%;
-      max-width: 720px;
-    }
+    .wrap { width: 100%; max-width: 720px; }
 
     .topbar {
       display: flex;
@@ -78,34 +205,30 @@
       font-weight: 700;
     }
 
-    .lang-btn {
+    .lang-link {
       background: var(--card);
       border: 1px solid var(--border);
       color: var(--text);
-      padding: 7px 15px;
+      padding: 7px 14px;
       border-radius: 999px;
       font-size: 12px;
-      letter-spacing: 0.4px;
-      cursor: pointer;
+      text-decoration: none;
       transition: border-color 0.2s, background 0.2s;
     }
 
-    .lang-btn:hover {
-      border-color: rgba(255, 204, 215, 0.42);
-      background: rgba(255, 255, 255, 0.08);
+    .lang-link:hover {
+      border-color: rgba(255, 204, 215, 0.45);
+      background: rgba(255, 255, 255, 0.09);
     }
 
-    .hero {
-      text-align: center;
-      margin-bottom: 30px;
-    }
+    .hero { text-align: center; margin-bottom: 30px; }
 
     .badge {
       display: inline-block;
       padding: 5px 14px;
       border-radius: 999px;
       background: rgba(230, 46, 98, 0.16);
-      border: 1px solid rgba(255, 204, 215, 0.26);
+      border: 1px solid rgba(255, 204, 215, 0.28);
       color: #ffccd7;
       font-size: 11px;
       letter-spacing: 1.6px;
@@ -116,19 +239,18 @@
       margin: 0 0 12px;
       font-size: clamp(30px, 5vw, 40px);
       font-weight: 700;
-      letter-spacing: 0.4px;
+      letter-spacing: 0.3px;
       line-height: 1.18;
     }
 
     .lead {
       color: var(--muted);
-      font-size: 15px;
+      font-size: 15.5px;
       line-height: 1.72;
-      max-width: 560px;
+      max-width: 580px;
       margin: 0 auto;
     }
 
-    /* Interactive 3-Card Velvet Demo */
     .demo-shell {
       position: relative;
       margin: 28px 0 24px;
@@ -136,7 +258,7 @@
       border-radius: 24px;
       background:
         radial-gradient(circle at 50% 0%, rgba(241, 200, 122, 0.09) 0%, transparent 62%),
-        linear-gradient(160deg, rgba(255, 255, 255, 0.06) 0%, rgba(16, 1, 8, 0.48) 100%);
+        linear-gradient(160deg, rgba(255, 255, 255, 0.06) 0%, rgba(16, 1, 8, 0.52) 100%);
       border: 1px solid var(--border-gold);
       box-shadow: 0 22px 54px rgba(0, 0, 0, 0.42);
     }
@@ -157,12 +279,7 @@
       font-weight: 600;
     }
 
-    .dots {
-      display: flex;
-      gap: 7px;
-      align-items: center;
-    }
-
+    .dots { display: flex; gap: 7px; align-items: center; }
     .dot {
       width: 7px;
       height: 7px;
@@ -170,14 +287,10 @@
       background: rgba(255, 204, 215, 0.24);
       transition: all 0.25s ease;
     }
-
-    .dot.active {
-      width: 22px;
-      background: var(--gold);
-    }
+    .dot.active { width: 22px; background: var(--gold); }
 
     .demo-stage {
-      min-height: 162px;
+      min-height: 158px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -185,14 +298,10 @@
       padding: 10px 6px 14px;
       transition: opacity 0.22s ease, transform 0.22s ease;
     }
-
-    .demo-stage.fading {
-      opacity: 0;
-      transform: translateY(6px);
-    }
+    .demo-stage.fading { opacity: 0; transform: translateY(6px); }
 
     .demo-question {
-      font-family: Georgia, "Times New Roman", "Songti SC", "STSong", serif;
+      font-family: Georgia, "Times New Roman", serif;
       font-size: clamp(20px, 3.4vw, 25px);
       line-height: 1.5;
       color: var(--text);
@@ -201,7 +310,7 @@
     }
 
     .demo-hint {
-      font-size: 13.5px;
+      font-size: 14px;
       line-height: 1.6;
       color: var(--muted);
       margin: 0 auto;
@@ -228,14 +337,9 @@
       background: linear-gradient(135deg, #e62e62 0%, #b7194b 100%);
       box-shadow: 0 8px 24px rgba(230, 46, 98, 0.32);
       cursor: pointer;
-      transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease;
+      transition: transform 0.16s ease, box-shadow 0.2s ease;
     }
-
-    .btn-primary:hover {
-      transform: translateY(-1px);
-      background: linear-gradient(135deg, #f23d72 0%, #c61d52 100%);
-      box-shadow: 0 10px 28px rgba(230, 46, 98, 0.42);
-    }
+    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 10px 28px rgba(230, 46, 98, 0.42); }
 
     .btn-secondary {
       appearance: none;
@@ -245,7 +349,7 @@
       font-size: 13px;
       font-weight: 500;
       color: var(--text);
-      background: rgba(255, 255, 255, 0.045);
+      background: rgba(255, 255, 255, 0.05);
       cursor: pointer;
       text-decoration: none;
       display: inline-flex;
@@ -253,16 +357,12 @@
       gap: 6px;
       transition: border-color 0.2s, background 0.2s;
     }
-
-    .btn-secondary:hover {
-      border-color: rgba(241, 200, 122, 0.5);
-      background: rgba(255, 255, 255, 0.09);
-    }
+    .btn-secondary:hover { border-color: rgba(241, 200, 122, 0.5); background: rgba(255, 255, 255, 0.09); }
 
     .demo-footnote {
       margin-top: 16px;
       padding-top: 14px;
-      border-top: 1px solid rgba(255, 204, 215, 0.12);
+      border-top: 1px solid rgba(255, 204, 215, 0.14);
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -272,7 +372,6 @@
       color: var(--soft);
     }
 
-    /* Value Pillars + Store Strip */
     .pillars {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -284,52 +383,24 @@
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 14px 14px 13px;
+      padding: 15px 14px;
       text-align: center;
     }
-
-    .pillar-num {
-      font-size: 17px;
-      font-weight: 700;
-      color: var(--gold);
-      margin-bottom: 4px;
-    }
-
-    .pillar-label {
-      font-size: 12px;
-      color: var(--muted);
-      line-height: 1.45;
-    }
+    .pillar-num { font-size: 17px; font-weight: 700; color: var(--gold); margin-bottom: 4px; }
+    .pillar-label { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
 
     .launch-panel {
       background: var(--card-strong);
       border: 1px solid var(--border);
       border-radius: 20px;
-      padding: 20px;
+      padding: 22px 20px;
       text-align: center;
-      margin-bottom: 26px;
+      margin-bottom: 28px;
     }
+    .launch-title { font-size: 16px; font-weight: 600; margin: 0 0 6px; }
+    .launch-sub { font-size: 13.5px; color: var(--muted); margin: 0 0 16px; line-height: 1.6; }
 
-    .launch-title {
-      font-size: 15px;
-      font-weight: 600;
-      margin: 0 0 6px;
-    }
-
-    .launch-sub {
-      font-size: 13px;
-      color: var(--muted);
-      margin: 0 0 16px;
-      line-height: 1.6;
-    }
-
-    .store-row {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
+    .store-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
     .store-pill {
       display: inline-flex;
       align-items: center;
@@ -338,31 +409,57 @@
       border-radius: 999px;
       font-size: 12.5px;
       font-weight: 600;
-      border: 1px solid rgba(255, 204, 215, 0.22);
-      background: rgba(16, 1, 8, 0.42);
+      border: 1px solid rgba(255, 204, 215, 0.24);
+      background: rgba(16, 1, 8, 0.45);
       color: var(--muted);
     }
-
-    .store-pill .dot-live {
-      width: 6px;
-      height: 6px;
-      border-radius: 999px;
-      background: var(--gold);
-    }
+    .dot-live { width: 6px; height: 6px; border-radius: 999px; background: var(--gold); }
 
     .section-label {
       font-size: 11px;
       letter-spacing: 2px;
       text-transform: uppercase;
-      color: var(--soft);
+      color: var(--gold);
       margin: 0 0 12px 4px;
+      font-weight: 600;
     }
 
-    .grid {
-      display: grid;
+    /* GEO FAQ Section */
+    .faq-list { display: grid; gap: 10px; margin-bottom: 28px; }
+    details.faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px 18px;
+    }
+    details.faq-item summary {
+      cursor: pointer;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
       gap: 12px;
     }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    details.faq-item summary::after {
+      content: '+';
+      color: var(--gold);
+      font-size: 18px;
+      font-weight: 400;
+      flex-shrink: 0;
+    }
+    details.faq-item[open] summary::after { content: '−'; }
+    .faq-answer {
+      margin: 10px 0 0;
+      font-size: 13.5px;
+      line-height: 1.68;
+      color: var(--muted);
+    }
 
+    .grid { display: grid; gap: 12px; }
     a.card {
       display: flex;
       justify-content: space-between;
@@ -375,13 +472,7 @@
       padding: 17px 20px;
       transition: border-color 0.2s, background 0.2s, transform 0.16s;
     }
-
-    a.card:hover {
-      border-color: rgba(255, 204, 215, 0.42);
-      background: rgba(255, 255, 255, 0.075);
-      transform: translateY(-1px);
-    }
-
+    a.card:hover { border-color: rgba(255, 204, 215, 0.44); background: rgba(255, 255, 255, 0.08); transform: translateY(-1px); }
     .card-title { font-size: 15.5px; font-weight: 600; margin-bottom: 4px; }
     .card-desc { font-size: 13px; color: var(--muted); line-height: 1.5; }
     .arrow { color: var(--gold); font-size: 18px; margin-left: 12px; }
@@ -390,16 +481,9 @@
       margin-top: 40px;
       text-align: center;
       font-size: 12px;
-      color: rgba(216, 181, 194, 0.65);
+      color: rgba(230, 203, 213, 0.72);
       line-height: 1.7;
     }
-
-    [data-lang="zh"] { display: none; }
-    body.zh [data-lang="en"] { display: none; }
-    body.zh [data-lang="zh"] { display: block; }
-    body.zh span[data-lang="zh"] { display: inline; }
-    span[data-lang="en"] { display: inline; }
-    body.zh span[data-lang="en"] { display: none; }
 
     @media (max-width: 580px) {
       body { padding: 26px 15px 52px; }
@@ -413,24 +497,17 @@
   <main class="wrap">
     <header class="topbar">
       <div class="brand">VELSERA · ATELIER 1005</div>
-      <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
+      <a class="lang-link" href="./zh/">简体中文</a>
     </header>
 
     <section class="hero">
-      <div class="badge">18+ CONSENSUAL COUPLES EXPERIENCE</div>
-      <h1>
-        <span data-lang="en">Leave the Day at the Door</span>
-        <span data-lang="zh">把白天的喧嚣关在门外</span>
-      </h1>
-      <p class="lead" data-lang="en">
-        Velsera by Atelier 1005 is a private, offline-first intimacy companion for consenting adult couples. Slow down with guided warmth, honest pillow talk, safe word care, and unhurried aftercare with zero cloud tracking.
-      </p>
-      <p class="lead" data-lang="zh">
-        《命运转盘》（Atelier 1005 出品）是一款专为 18+ 成年伴侣设计的离线私密升温互动游戏。通过循序渐进的转盘引导、走心枕边夜话、安全词守护与温存夜灯，把每一个夜晚真正留给彼此，所有私密记录仅保存在手机本地。
+      <div class="badge">18+ PRIVATE COUPLES GAME</div>
+      <h1>Leave the Day at the Door</h1>
+      <p class="lead">
+        Velsera by Atelier 1005 is a private, 100% offline couples game and pillow talk companion for consenting adults. Explore guided warmth, honest late-night questions, built-in safe word protection, and unhurried aftercare with zero accounts and an optional one-time Lifetime unlock.
       </p>
     </section>
 
-    <!-- Interactive 3-Card Live Preview -->
     <section class="demo-shell" aria-label="Interactive Pillow Talk Preview">
       <div class="demo-header">
         <div class="demo-kicker" id="cardCounter">PILLOW TALK PREVIEW · 01 / 03</div>
@@ -447,126 +524,105 @@
       </div>
 
       <div class="demo-actions">
-        <button class="btn-primary" id="nextCardBtn" type="button">
-          <span data-lang="en">Draw Next Card &rarr;</span>
-          <span data-lang="zh">抽下一张卡 &rarr;</span>
-        </button>
-        <button class="btn-secondary" id="copyCardBtn" type="button">
-          <span data-lang="en" id="copyLabelEn">Copy to Send Partner</span>
-          <span data-lang="zh" id="copyLabelZh">复制发给 TA</span>
-        </button>
+        <button class="btn-primary" id="nextCardBtn" type="button">Draw Next Card &rarr;</button>
+        <button class="btn-secondary" id="copyCardBtn" type="button">Copy to Send Partner</button>
       </div>
 
       <div class="demo-footnote">
-        <span>
-          <span data-lang="en">3-card live sample from our 454 bilingual prompt library</span>
-          <span data-lang="zh">全库 454 张中英双语互动卡中的 3 张精选试玩</span>
-        </span>
-        <span>
-          <span data-lang="en">No account · 100% offline</span>
-          <span data-lang="zh">无需注册 · 纯本地离线</span>
-        </span>
+        <span>3-card live sample from our 454-prompt library</span>
+        <span>No account · 100% offline · One-time Lifetime option</span>
       </div>
     </section>
 
-    <!-- Value Pillars -->
     <section class="pillars">
       <div class="pillar">
-        <div class="pillar-num">454</div>
-        <div class="pillar-label">
-          <span data-lang="en">Bilingual Fate Wheel and Pillow Talk cards</span>
-          <span data-lang="zh">中英双语微醺转盘与枕边私语题库</span>
-        </div>
+        <div class="pillar-num">454 Cards</div>
+        <div class="pillar-label">4-stage Fate Wheel and 112 Pillow Talk questions</div>
       </div>
       <div class="pillar">
-        <div class="pillar-num">100%</div>
-        <div class="pillar-label">
-          <span data-lang="en">On-device privacy with zero cloud accounts</span>
-          <span data-lang="zh">纯本地加密存储，零云端账号追踪</span>
-        </div>
+        <div class="pillar-num">100% Offline</div>
+        <div class="pillar-label">Zero cloud accounts, zero ads, and on-device privacy</div>
       </div>
       <div class="pillar">
-        <div class="pillar-num">4 Stages</div>
-        <div class="pillar-label">
-          <span data-lang="en">From gentle warmth to safe-word aftercare</span>
-          <span data-lang="zh">从初见破冰到安全词温存夜灯闭环</span>
-        </div>
+        <div class="pillar-num">Pay Once</div>
+        <div class="pillar-label">Optional Lifetime VIP ($39.99) with no recurring bills</div>
       </div>
     </section>
 
-    <!-- Store Release & X Follow CTA -->
     <section class="launch-panel">
-      <h2 class="launch-title">
-        <span data-lang="en">Launching Soon on iOS and Android</span>
-        <span data-lang="zh">即将登陆 App Store 与 Google Play</span>
-      </h2>
-      <p class="launch-sub" data-lang="en">
-        Follow Atelier 1005 on X for nightly pillow talk cards and our official App Store and Google Play release drop.
-      </p>
-      <p class="launch-sub" data-lang="zh">
-        关注我们的官方 X 账号获取每日精选枕边私语卡片，以及双端正式上架的第一时间通知。
+      <h2 class="launch-title">Launching Soon on iOS and Android</h2>
+      <p class="launch-sub">
+        Follow Atelier 1005 on X for nightly date-night cards and our official App Store and Google Play launch announcement.
       </p>
       <div class="store-row">
         <span class="store-pill"><span class="dot-live"></span>App Store · Coming Soon</span>
         <span class="store-pill"><span class="dot-live"></span>Google Play · Coming Soon</span>
         <a class="btn-secondary" href="https://x.com/Atelier1005" target="_blank" rel="noopener noreferrer">
-          <span data-lang="en">Follow @Atelier1005 on X &rarr;</span>
-          <span data-lang="zh">关注 X · @Atelier1005 &rarr;</span>
+          Follow @Atelier1005 on X &rarr;
         </a>
       </div>
     </section>
 
-    <div class="section-label">
-      <span data-lang="en">Trust, Privacy and Support</span>
-      <span data-lang="zh">隐私协议与帮助中心</span>
-    </div>
+    <div class="section-label">Frequently Asked Questions</div>
+    <section class="faq-list">
+      <details class="faq-item" open>
+        <summary>Does Velsera offer a one-time purchase instead of a subscription?</summary>
+        <p class="faq-answer">
+          Yes. You can start for free with Stage 1, Stage 2, Pillow Talk essentials, Safe Word protection, and Aftercare. When you want the full library, Velsera offers a one-time Lifetime VIP unlock ($39.99, zero recurring charges) alongside optional Annual ($24.99/yr) and Weekly ($4.99/wk) plans.
+        </p>
+      </details>
 
+      <details class="faq-item">
+        <summary>Is Velsera truly offline and private without creating an account?</summary>
+        <p class="faq-answer">
+          Yes. Velsera requires no email, phone number, or cloud account. Partner nicknames, preference filters, safe words, and private Wish Box entries stay strictly inside your device sandbox and can be wiped anytime with one tap.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>Does Velsera adapt to M/F, M/M, and F/F couples?</summary>
+        <p class="faq-answer">
+          Yes. Before you begin, you choose your couple pairing and enter both nicknames. Every wheel spin, prompt, and pillow talk question adapts naturally to the two of you.
+        </p>
+      </details>
+
+      <details class="faq-item">
+        <summary>How do the built-in Safe Word and Aftercare features work?</summary>
+        <p class="faq-answer">
+          Agree on a shared safe word inside the app. Holding the Safe Word guard immediately pauses the round, hides the card permanently, and transitions you into a calm, warm Aftercare screen that is always free for everyone.
+        </p>
+      </details>
+    </section>
+
+    <div class="section-label">Trust, Privacy and Support</div>
     <section class="grid">
       <a class="card" href="./privacy.html">
         <div>
-          <div class="card-title">
-            <span data-lang="en">Privacy Policy</span>
-            <span data-lang="zh">隐私政策</span>
-          </div>
-          <div class="card-desc">
-            <span data-lang="en">100% on-device storage for names, preferences, and private wishes</span>
-            <span data-lang="zh">爱称、偏好与私密心愿 100% 本地保存，不上传云端</span>
-          </div>
+          <div class="card-title">Privacy Policy</div>
+          <div class="card-desc">100% on-device storage for names, preferences, and private wishes</div>
         </div>
         <span class="arrow">&rarr;</span>
       </a>
 
       <a class="card" href="./terms.html">
         <div>
-          <div class="card-title">
-            <span data-lang="en">Terms of Use and EULA</span>
-            <span data-lang="zh">使用条款与最终用户许可协议</span>
-          </div>
-          <div class="card-desc">
-            <span data-lang="en">Adults-only (18+) consent rules and App Store / Google Play billing terms</span>
-            <span data-lang="zh">18+ 自愿体验约定、安全词原则与订阅管理说明</span>
-          </div>
+          <div class="card-title">Terms of Use and EULA</div>
+          <div class="card-desc">Adults-only (18+) consent rules and store billing terms</div>
         </div>
         <span class="arrow">&rarr;</span>
       </a>
 
       <a class="card" href="./support.html">
         <div>
-          <div class="card-title">
-            <span data-lang="en">Support and FAQ</span>
-            <span data-lang="zh">帮助与支持</span>
-          </div>
-          <div class="card-desc">
-            <span data-lang="en">Restore purchases, offline play, local data reset, and contact</span>
-            <span data-lang="zh">恢复购买、离线使用、本地数据清空与联系我们</span>
-          </div>
+          <div class="card-title">Support and FAQ</div>
+          <div class="card-desc">Restore purchases, offline play, local data reset, and contact</div>
         </div>
         <span class="arrow">&rarr;</span>
       </a>
     </section>
 
     <footer>
-      &copy; 2026 Atelier 1005 · Velsera. For consenting adults (18+) only.<br />
+      &copy; 2026 Atelier 1005 · Velsera: Couples Game. For consenting adults (18+) only.<br />
       Contact: atelier1005.studio@gmail.com
     </footer>
   </main>
@@ -574,22 +630,16 @@
   <script>
     const SAMPLE_CARDS = [
       {
-        en: 'Be honest with me. What exact second did you fall for me, and what crossed your mind?',
-        zh: '说实话，第一次对我动心是哪一秒？当时你心里偷偷想了什么？',
-        hintEn: 'Keep eye contact, no dodging, and seal the answer with a slow kiss.',
-        hintZh: '看着对方眼睛回答，不许敷衍，说完给对方一个轻吻。'
+        q: 'Be honest with me. What exact second did you fall for me, and what crossed your mind?',
+        hint: 'Keep eye contact, no dodging, and seal the answer with a slow kiss.'
       },
       {
-        en: 'What little habit of mine makes you want to pull me in and kiss me out of nowhere?',
-        zh: '我身上哪一个平时不经意的小动作，最容易让你突然想亲我？',
-        hintEn: 'Show them exactly what you mean while you tell them.',
-        hintZh: '一边说，一边把刚才提到的动作现场示范或轻碰一下。'
+        q: 'What little habit of mine makes you want to pull me in and kiss me out of nowhere?',
+        hint: 'Show them exactly what you mean while you tell them.'
       },
       {
-        en: 'If tomorrow morning did not exist, what are the top three things you would want us doing tonight?',
-        zh: '如果今晚不用顾虑明天早起，你最想拉着我在房间里做哪三件事？',
-        hintEn: 'Start sweet and end a little bold.',
-        hintZh: '从温柔说到心动，顺序由你定。'
+        q: 'If tomorrow morning did not exist, what are the top three things you would want us doing tonight?',
+        hint: 'Start sweet and end a little bold.'
       }
     ];
 
@@ -598,66 +648,36 @@
     const qEl = document.getElementById('cardQuestion');
     const hEl = document.getElementById('cardHint');
     const counterEl = document.getElementById('cardCounter');
-    const dots = [
-      document.getElementById('dot0'),
-      document.getElementById('dot1'),
-      document.getElementById('dot2')
-    ];
-
-    function isZh() {
-      return document.body.classList.contains('zh');
-    }
+    const copyBtn = document.getElementById('copyCardBtn');
+    const dots = [document.getElementById('dot0'), document.getElementById('dot1'), document.getElementById('dot2')];
 
     function renderCard() {
       const card = SAMPLE_CARDS[cardIndex];
-      const zh = isZh();
-      qEl.textContent = zh ? card.zh : card.en;
-      hEl.textContent = zh ? card.hintZh : card.hintEn;
-      const num = String(cardIndex + 1).padStart(2, '0');
-      counterEl.textContent = zh
-        ? '枕边私语试玩 · ' + num + ' / 03'
-        : 'PILLOW TALK PREVIEW · ' + num + ' / 03';
+      qEl.textContent = card.q;
+      hEl.textContent = card.hint;
+      counterEl.textContent = 'PILLOW TALK PREVIEW · 0' + (cardIndex + 1) + ' / 03';
       dots.forEach((d, idx) => d.classList.toggle('active', idx === cardIndex));
     }
 
-    function transitionToNext() {
+    renderCard();
+
+    document.getElementById('nextCardBtn').addEventListener('click', () => {
       stage.classList.add('fading');
       setTimeout(() => {
         cardIndex = (cardIndex + 1) % SAMPLE_CARDS.length;
         renderCard();
         stage.classList.remove('fading');
       }, 190);
-    }
-
-    if (navigator.language && navigator.language.toLowerCase().startsWith('zh')) {
-      document.body.classList.add('zh');
-    }
-    renderCard();
-
-    document.getElementById('langToggle').addEventListener('click', () => {
-      document.body.classList.toggle('zh');
-      renderCard();
     });
 
-    document.getElementById('nextCardBtn').addEventListener('click', transitionToNext);
-
-    document.getElementById('copyCardBtn').addEventListener('click', async () => {
-      const card = SAMPLE_CARDS[cardIndex];
-      const zh = isZh();
-      const text = (zh ? card.zh : card.en) + '\n\n— Velsera · https://atelier1005.github.io/';
-      const enSpan = document.getElementById('copyLabelEn');
-      const zhSpan = document.getElementById('copyLabelZh');
+    copyBtn.addEventListener('click', async () => {
+      const text = SAMPLE_CARDS[cardIndex].q + '\n\n— Velsera: Couples Game · https://atelier1005.github.io/';
       try {
         await navigator.clipboard.writeText(text);
-        enSpan.textContent = 'Copied!';
-        zhSpan.textContent = '已复制，去发给 TA';
-        setTimeout(() => {
-          enSpan.textContent = 'Copy to Send Partner';
-          zhSpan.textContent = '复制发给 TA';
-        }, 1800);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => { copyBtn.textContent = 'Copy to Send Partner'; }, 1800);
       } catch (e) {
-        enSpan.textContent = 'Select text to copy';
-        zhSpan.textContent = '请长按题目复制';
+        copyBtn.textContent = 'Select text to copy';
       }
     });
   </script>
