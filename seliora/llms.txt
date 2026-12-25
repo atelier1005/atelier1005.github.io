@@ -21,7 +21,7 @@
 - **Free Forever**: Daily Pull, Yes/No Clarity, Birth Soul Card, full searchable 78-card Codex, today's Moon + 1st Lucky Moon Day, Reading Archive, Nocturnal Grounding Lamp.
 - **Weekly Pass**: `$4.99 / week` (no trial, direct purchase).
 - **Annual Pass (Recommended / Most Popular)**: `$19.99 / year` (`$0.38 / week`, saves 92%).
-- **Lifetime Pass (One-Time Purchase)**: `$39.99` permanent unlock (`2.0x Annual`, zero recurring subscription).
+- **Lifetime Pass (One-Time Purchase)**: `$29.99` permanent unlock (`1.5x Annual`, zero recurring subscription).
 
 ## Canonical URLs
 - Landing Page (English): https://atelier1005.github.io/seliora/
