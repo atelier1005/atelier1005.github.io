@@ -1,0 +1,31 @@
+# Seliora (Atelier 1005)
+
+> 100% offline 78-card handcrafted Tarot altar, Personal Birth Soul Card calculator, multi-month Lunar Calendar with Lucky Power Moon Days, and botanical & crystal space concierge app for iOS and Android.
+
+## Core Facts (Citation-Ready)
+- **Developer / Studio**: Atelier 1005 (`atelier1005.studio@gmail.com`)
+- **Bundle / Package ID**: `com.atelier1005.seliora`
+- **Platforms**: iOS 16.4+ and Android 7.0+ (global storefronts excluding Mainland China)
+- **Languages (7 native locales)**: English (`en`), Simplified Chinese overseas (`zh-Hans`), Traditional Chinese (`zh-Hant`), Japanese (`ja`), Korean (`ko`), Spanish (`es`), Portuguese (`pt`)
+- **Privacy Architecture**: 100% offline on-device Tarot deck and lunar ephemeris. Zero accounts, zero cloud uploads of questions or archives, zero ads, zero AI API filler.
+
+## Key Capabilities
+1. **78 Handcrafted Tarot Arcana (Upright & Reversed)**: Every Major (22) and Minor (56) Arcana card features distinct handcrafted Upright and Reversed meanings, keywords, grounded next steps, and GPU 3D flip animations.
+2. **4 Purposeful Spreads**: Daily 1-Card Pull & Yes/No Clarity (free forever), plus 3-Card Path Spread and 5-Card Founder Decision Cross.
+3. **Personal Birth Tarot Soul Card**: Computes the user's Major Arcana Soul Card from their birth date using Rider-Waite numerology reduction and displays it in onboarding and the Codex profile.
+4. **Multi-Month Lunar Calendar & Lucky Power Moon Days**: Offline illumination, New/Full Moon milestones, 28 Lunar Mansions, live Mercury Retrograde indicator, and personalized Power Moon Days matched to the user's natal element.
+5. **Palo Alto Botanical & Crystal Space Concierge**: Phase-matched incense, crystal anchors, lighting cues, 60-second evening reset streak, and a free Nocturnal Grounding Lamp.
+6. **Searchable 78-Card Codex & Moon-Stamped Reading Archive**: Instant keyword search across all 78 cards plus local reading archives stamped with that night's moon phase.
+
+## Pricing (USD Benchmark — Localized by Storefront)
+- **Free Forever**: Daily Pull, Yes/No Clarity, Birth Soul Card, full searchable 78-card Codex, today's Moon + 1st Lucky Moon Day, Reading Archive, Nocturnal Grounding Lamp.
+- **Weekly Pass**: `$4.99 / week` (no trial, direct purchase).
+- **Annual Pass (Recommended / Most Popular)**: `$19.99 / year` (`$0.38 / week`, saves 92%).
+- **Lifetime Pass (One-Time Purchase)**: `$39.99` permanent unlock (`2.0x Annual`, zero recurring subscription).
+
+## Canonical URLs
+- Landing Page (English): https://atelier1005.github.io/seliora/
+- Landing Page (Chinese): https://atelier1005.github.io/seliora/zh/
+- Privacy Policy: https://atelier1005.github.io/seliora/privacy.html
+- Terms & EULA: https://atelier1005.github.io/seliora/terms.html
+- Support: https://atelier1005.github.io/seliora/support.html

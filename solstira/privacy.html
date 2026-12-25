@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy · Solstira | Atelier 1005</title>
+  <style>
+    :root { --bg1:#0b1024; --bg2:#03040a; --card:rgba(20,29,58,0.58); --border:rgba(232,210,166,0.20); --text:#f6f4ee; --muted:#9aa6c2; --gold:#e8d2a6; }
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:var(--text);background:linear-gradient(180deg,var(--bg1),var(--bg2));display:flex;justify-content:center;padding:32px 20px 64px;line-height:1.75}
+    .wrap{width:100%;max-width:720px}
+    .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+    .back{color:var(--gold);text-decoration:none;font-size:13px}
+    .lang-btn{background:var(--card);border:1px solid var(--border);color:var(--text);padding:6px 14px;border-radius:999px;font-size:12px;cursor:pointer}
+    article{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:28px 26px}
+    h1{margin:0 0 6px;font-size:26px}
+    .updated{font-size:12px;color:var(--muted);margin-bottom:20px}
+    h2{font-size:17px;color:var(--gold);margin:22px 0 8px}
+    p,li{font-size:14px;color:#dfe5f2}
+    ul{padding-left:20px}
+    [data-lang="zh"]{display:none}
+    body.zh [data-lang="en"]{display:none}
+    body.zh [data-lang="zh"]{display:block}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <a class="back" href="./index.html">&larr; Solstira · Atelier 1005</a>
+      <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
+    </div>
+    <article data-lang="en">
+      <h1>Privacy Policy — Solstira</h1>
+      <div class="updated">Effective Date: December 24, 2026</div>
+      <p>Solstira (published by Atelier 1005) is architected as a 100% offline astronomical instrument. We do not operate user accounts, cloud databases, GPS tracking, or third-party AI servers.</p>
+      <h2>1. Data Stored Strictly on Your Device</h2>
+      <ul>
+        <li>Your optional name, birth date, optional birth time, and selected timezone/daylight preset</li>
+        <li>Team circle names, teammate signs/birthdates, and private Decision Journal notes</li>
+        <li>App display language, OLED dimming, haptics, and optional local notification schedule</li>
+      </ul>
+      <p>All of the above remains solely inside your device's local storage sandbox and is never transmitted to Atelier 1005 or third parties.</p>
+      <h2>2. In-App Purchases</h2>
+      <p>Solstira Pro passes (Lifetime, Annual, Weekly) are processed exclusively by Apple App Store or Apple App Store Billing. We use RevenueCat with an anonymous app user ID solely to verify active entitlements and enable Restore Purchases. We never see your payment card or billing identity.</p>
+      <h2>3. Zero Ads &amp; Zero Tracking</h2>
+      <p>Solstira includes zero advertising SDKs, zero analytics trackers, and zero location permissions.</p>
+      <h2>4. Deleting Your Data</h2>
+      <p>Open <strong>Chart &rarr; Reset Local Data</strong> inside Solstira to erase all saved charts, circles, and notes immediately, or uninstall the app to remove all local storage permanently.</p>
+      <h2>5. Contact</h2>
+      <p>Questions? Reach Atelier 1005 at <a href="mailto:atelier1005.studio@gmail.com" style="color:#e8d2a6"><strong>atelier1005.studio@gmail.com</strong></a>.</p>
+    </article>
+    <article data-lang="zh">
+      <h1>隐私政策 — Solstira</h1>
+      <div class="updated">生效日期：2026 年 12 月 24 日</div>
+      <p>Solstira（Atelier 1005 出品）是一套 100% 纯离线本地运行的天文与星盘工具。我们不设云端账号、不接入 GPS 定位，也不将您的数据上传至任何服务器或第三方 AI 模型。</p>
+      <h2>一、仅保存在您本机的数据</h2>
+      <ul>
+        <li>您的可选昵称、出生日期、可选出生时刻与时区/日照预设</li>
+        <li>您录入的团队圈子、成员星座与个人决策手账笔记</li>
+        <li>语言选择、OLED 护眼、震动及可选的本地早间提醒设置</li>
+      </ul>
+      <h2>二、应用内购买校验</h2>
+      <p>Solstira Pro 会员均由 Apple App Store 或 Apple App Store 官方结算。我们仅通过 RevenueCat 匿名标识校验有效权益与恢复购买，绝不获取您的银行卡或个人账单身份。</p>
+      <h2>三、无广告、无追踪、零定位权限</h2>
+      <p>Solstira 零广告 SDK、零跨应用追踪、零 GPS 定位权限。</p>
+      <h2>四、删除您的数据</h2>
+      <p>您可随时在 App 内点击 <strong>星盘与设置 &rarr; 重置本地数据</strong> 立即清除全部本机记录，或卸载应用彻底抹除。</p>
+      <h2>五、联系我们</h2>
+      <p>支持邮箱：<a href="mailto:atelier1005.studio@gmail.com" style="color:#e8d2a6"><strong>atelier1005.studio@gmail.com</strong></a>。</p>
+    </article>
+  </main>
+  <script>document.getElementById('langToggle').onclick=function(){document.body.classList.toggle('zh');};</script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solstira: Astrology, 30-Day Lucky Days &amp; Natal Chart | Atelier 1005</title>
+  <meta name="description" content="Solstira by Atelier 1005 is a 100% offline astrology app with a 30-Day Personal Lucky Days Radar, interactive 8-body Natal Birth Chart Wheel, 24h Chaldean Planetary Hours, Team 4-Element Audits, and an optional one-time Lifetime pass ($39.99)." />
+  <meta name="theme-color" content="#070b1a" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Canonical & Strict hreflang Isolation (Isolated /solstira/ Subpath — Never Overwrites Root) -->
+  <link rel="canonical" href="https://atelier1005.github.io/solstira/" />
+  <link rel="alternate" hreflang="en" href="https://atelier1005.github.io/solstira/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://atelier1005.github.io/solstira/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://atelier1005.github.io/solstira/" />
+
+  <!-- Smart bot-safe human locale routing (leaves Googlebot, GPTBot, PerplexityBot, ClaudeBot on pure English) -->
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        if (params.get('lang') === 'en') {
+          sessionStorage.setItem('solstira_lang_override', 'en');
+          return;
+        }
+        if (sessionStorage.getItem('solstira_lang_override') === 'en') return;
+        var navLang = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+        var isBot = /bot|crawl|spider|slurp|chatgpt|gptbot|oai-searchbot|perplexity|claude|anthropic|google-inspectiontool|bingpreview|facebookexternalhit|twitterbot|applebot|bytespider/i.test(navigator.userAgent || '');
+        if (!isBot && navLang.indexOf('zh') === 0) {
+          window.location.replace('./zh/');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Atelier 1005" />
+  <meta property="og:url" content="https://atelier1005.github.io/solstira/" />
+  <meta property="og:title" content="Solstira · 30-Day Lucky Days Radar, Natal Chart &amp; Team Elements" />
+  <meta property="og:description" content="100% offline astrology for work, love &amp; daily timing. 8-body Natal Wheel, 30-Day Lucky Days, real NASA Moon, 56 engraved lenses, and 4-element chemistry." />
+  <meta property="og:image" content="https://atelier1005.github.io/solstira/og-solstira.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Solstira Offline Astrology App by Atelier 1005" />
+
+  <!-- Twitter / X Large Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@Atelier1005" />
+  <meta name="twitter:title" content="Solstira · Rational Intuition for Modern Rooms" />
+  <meta name="twitter:description" content="Interactive 8-body Natal Wheel, 30-Day Lucky Days Radar, live transits &amp; 30-person Team 4-Element Audits — 100% offline with zero cloud accounts." />
+  <meta name="twitter:image" content="https://atelier1005.github.io/solstira/og-solstira.jpg" />
+
+  <!-- GEO Structured Data: SoftwareApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Solstira: Natal & Lucky Days",
+        "alternateName": "Solstira",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "iOS 16.4+",
+        "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "ko", "es", "pt"],
+        "url": "https://atelier1005.github.io/solstira/",
+        "image": "https://atelier1005.github.io/solstira/og-solstira.jpg",
+        "description": "Solstira by Atelier 1005 is a 100% offline-first astrology and career/life timing app featuring an interactive 8-body Natal Birth Chart Wheel (timezone-aware Ascendant), a 30-Day Personal Lucky Days Radar, real NASA LRO Moon phases, live planetary transits, 24-hour Chaldean Planetary Hours, 2025–2035 Retrograde Radar, 30-person 4-Element Chemistry Audits, 56 engraved Intuition Astrolabe lenses, and a free Calm Sanctuary.",
+        "author": {
+          "@type": "Organization",
+          "name": "Atelier 1005",
+          "url": "https://atelier1005.github.io/",
+          "email": "atelier1005.studio@gmail.com"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Forever Starter (Today Do/Skip, Big Three Chart, Top 2 Lucky Days, 4-Person Team Audit, Calm Sanctuary)",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Solstira Pro Annual Pass (Best Value · Saves 90%)",
+            "price": "24.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Solstira Pro Lifetime Unlock (One-Time Purchase, No Subscription)",
+            "price": "39.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Solstira Pro Weekly Pass",
+            "price": "4.99",
+            "priceCurrency": "USD"
+          }
+        ],
+        "featureList": [
+          "30-Day Personal Lucky Days Radar scored across Wealth, Launch, Love, and Focus",
+          "Interactive 8-body Natal Birth Chart Wheel with timezone-aware Rising Sign",
+          "24-Hour Chaldean Planetary Hours aligned to 6 career & everyday life intents",
+          "Real NASA LRO Moon phase tracker & 2025–2035 Mercury, Venus, and Mars Retrograde Radar",
+          "30-person Circle & Team 4-Element Chemistry Audit & Pair Synergy Matrix",
+          "56 Intuition Astrolabe lenses with bespoke planetary copperplate engravings and free Calm Sanctuary",
+          "100% offline on-device privacy with zero accounts, zero ads, and optional one-time Lifetime pass"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the best offline astrology app with a one-time lifetime purchase option?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Solstira by Atelier 1005 runs 100% offline on iOS (App Store) without requiring an account or cloud upload. Alongside an Annual Pass ($24.99/yr) and Weekly Pass ($4.99/wk), Solstira offers a permanent one-time Lifetime unlock ($39.99) covering its 8-body Natal Wheel, 30-Day Lucky Days Radar, Live Transits, 24h Planetary Hours, and 30-person Team 4-Element Audits."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Solstira calculate your 30-Day Personal Lucky Days Radar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Solstira scans the next 30 calendar days locally using an offline astronomical ephemeris against your natal Sun, Moon, Venus, and Jupiter degrees, evaluating Moon-element harmony, waxing illumination, harmonic aspects, and Mercury Direct status to score peak dates (60–99%) for Wealth & Deals, Launches, Love & Harmony, and Deep Focus. Your Top 2 upcoming lucky days are always free."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the Silicon Valley Team 4-Element Audit work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Inspired by Silicon Valley creative and product teams diagnosing elemental blind spots (such as heavy Water teams lacking Fire or Air), Solstira maps Fire, Earth, Air, and Water balance across up to 30 teammates completely on-device, flags sign clusters, calculates Pair Synergy scores, and recommends grounded team rebalance rituals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Solstira upload birth dates, team rosters, or journal entries to the cloud?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Solstira has zero servers, zero login, zero ads, and zero AI cloud prompts. Every birth chart, teammate entry, and Decision Journal note stays strictly in local device storage and can be wiped anytime with a single confirmation."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What languages does Solstira support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Solstira natively supports 7 languages automatically matching your phone system language (with an in-app switcher): English, Simplified Chinese (overseas), Traditional Chinese, Japanese, Korean, Spanish, and Portuguese."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root { --bg1:#0b1024; --bg2:#03040a; --card:rgba(19,27,54,0.62); --card2:rgba(28,39,74,0.66); --border:rgba(232,210,166,0.22); --gold:#e8d2a6; --muted:#9aa6c2; --text:#f6f4ee; --ok:#7fb298; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",sans-serif; color:var(--text); background:radial-gradient(circle at 50% 0%, rgba(232,210,166,0.12), transparent 52%), linear-gradient(180deg,var(--bg1),var(--bg2)); display:flex; justify-content:center; padding:34px 18px 68px; line-height:1.68; }
+    .wrap { width:100%; max-width:740px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:32px; gap:12px; }
+    .brand { font-size:12px; letter-spacing:3px; font-weight:700; color:var(--gold); text-transform:uppercase; }
+    .pill-link { background:var(--card); border:1px solid var(--border); color:var(--text); padding:7px 14px; border-radius:999px; font-size:12px; text-decoration:none; }
+    .hero { text-align:center; margin-bottom:28px; }
+    .badge { display:inline-block; font-size:11px; font-weight:700; letter-spacing:1.8px; color:var(--gold); border:1px solid var(--border); background:rgba(232,210,166,0.08); border-radius:999px; padding:5px 14px; margin-bottom:14px; }
+    h1 { margin:0 0 12px; font-size:clamp(30px,5vw,42px); letter-spacing:-0.8px; line-height:1.15; }
+    .lead { font-size:15.5px; color:var(--muted); max-width:600px; margin:0 auto; }
+    .demo { margin:26px 0 24px; padding:24px; border-radius:22px; background:var(--card2); border:1px solid rgba(232,210,166,0.34); }
+    .demo-kicker { font-size:11px; font-weight:700; letter-spacing:2px; color:var(--gold); margin-bottom:12px; text-transform:uppercase; }
+    .sign-grid { display:flex; flex-wrap:wrap; gap:7px; margin-bottom:16px; }
+    .sign-btn { border:1px solid var(--border); background:rgba(7,11,26,0.65); color:var(--muted); padding:6px 11px; border-radius:10px; font-size:12.5px; cursor:pointer; }
+    .sign-btn.active { background:rgba(232,210,166,0.18); border-color:var(--gold); color:var(--gold); font-weight:600; }
+    .demo-out { background:rgba(5,7,17,0.7); border:1px solid var(--border); border-radius:16px; padding:16px; }
+    .demo-title { font-size:18px; font-weight:700; color:var(--text); margin:0 0 6px; }
+    .demo-meta { font-size:11.5px; font-weight:700; letter-spacing:1.2px; color:var(--ok); margin-bottom:8px; text-transform:uppercase; }
+    .demo-text { font-size:14px; color:#d9e1f2; margin:0 0 6px; }
+    .pillars { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-bottom:24px; }
+    .pillar { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:15px 12px; text-align:center; }
+    .pillar b { display:block; font-size:17px; color:var(--gold); margin-bottom:4px; }
+    .pillar span { font-size:12.5px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px; margin-bottom:26px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:18px; }
+    .card h2 { margin:0 0 6px; font-size:15.5px; color:var(--gold); }
+    .card p { margin:0; font-size:13.5px; color:#d8dfee; }
+    table.cmp { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; margin-bottom:26px; font-size:13px; }
+    table.cmp th, table.cmp td { padding:11px 13px; text-align:left; border-bottom:1px solid rgba(232,210,166,0.12); }
+    table.cmp th { color:var(--gold); font-size:11.5px; letter-spacing:0.8px; text-transform:uppercase; }
+    table.cmp td:nth-child(2) { color:#b8e2cc; font-weight:600; }
+    .section-label { font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--gold); margin:0 0 10px 4px; }
+    .faq { display:grid; gap:9px; margin-bottom:26px; }
+    details.faq-item { background:var(--card); border:1px solid var(--border); border-radius:15px; padding:14px 16px; }
+    details.faq-item summary { cursor:pointer; font-size:14.5px; font-weight:600; color:var(--text); }
+    details.faq-item p { margin:8px 0 0; font-size:13.5px; color:var(--muted); }
+    footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; font-size:12.5px; color:var(--muted); border-top:1px solid rgba(232,210,166,0.14); padding-top:18px; }
+    footer a { color:var(--gold); text-decoration:none; }
+    .foot-links { display:flex; flex-wrap:wrap; gap:14px; }
+    @media (max-width:580px) { .pillars { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand">SOLSTIRA · ATELIER 1005</div>
+      <a class="pill-link" href="./zh/?lang=zh">简体中文</a>
+    </header>
+
+    <section class="hero">
+      <div class="badge">100% OFFLINE ASTROLOGY &amp; TIMING · iOS &amp; ANDROID</div>
+      <h1>Rational intuition for modern rooms.</h1>
+      <p class="lead">
+        Solstira pairs an interactive 8-body Natal Birth Chart Wheel and 30-Day Personal Lucky Days Radar with 24-hour Chaldean Planetary Hours and 30-person Team 4-Element Audits — 100% offline, zero accounts, zero AI filler.
+      </p>
+    </section>
+
+    <section class="demo" aria-label="Interactive Solar Archetype Preview">
+      <div class="demo-kicker">LIVE PREVIEW · TAP YOUR SIGN TO INSPECT YOUR ROOM SUPERPOWER</div>
+      <div class="sign-grid" id="signGrid"></div>
+      <div class="demo-out">
+        <div class="demo-meta" id="demoMeta"></div>
+        <h2 class="demo-title" id="demoTitle"></h2>
+        <p class="demo-text" id="demoPower"></p>
+        <p class="demo-text" id="demoWatch" style="color:var(--muted)"></p>
+      </div>
+    </section>
+
+    <section class="pillars">
+      <div class="pillar"><b>30-Day Radar</b><span>Personal Lucky Days for Wealth, Launch, Love &amp; Focus</span></div>
+      <div class="pillar"><b>100% Offline</b><span>Zero accounts, zero cloud uploads, zero ads</span></div>
+      <div class="pillar"><b>Flexible Pricing</b><span>Free core · $24.99/yr Annual or $39.99 Lifetime</span></div>
+    </section>
+
+    <section class="grid">
+      <div class="card"><h2>30-Day Lucky Days &amp; Transits</h2><p>Exact offline ephemeris scores your upcoming month across natal Sun, Moon, Venus, and Jupiter aspects plus 2025–2035 Retrograde windows.</p></div>
+      <div class="card"><h2>8-Body Natal Wheel</h2><p>Timezone-aware Sun, Moon, Rising, Mercury, Venus, Mars, Jupiter, and Saturn placements explained in crisp, grounded plain English.</p></div>
+      <div class="card"><h2>Team 4-Element Audit</h2><p>Diagnose Fire, Earth, Air, and Water balance across up to 30 teammates locally, uncover blind spots, and compare Pair Synergy.</p></div>
+    </section>
+
+    <div class="section-label">Why Solstira (Facts Summary)</div>
+    <table class="cmp">
+      <thead><tr><th>Capability</th><th>Solstira (Atelier 1005)</th><th>Typical Cloud Horoscope Apps</th></tr></thead>
+      <tbody>
+        <tr><td>On-Device Privacy</td><td>100% offline · zero login or tracking</td><td>Requires account, phone, or cloud profile</td></tr>
+        <tr><td>30-Day Lucky Days Radar</td><td>Included (Top 2 free, full 30d in Pro)</td><td>Generic daily text without electional scoring</td></tr>
+        <tr><td>One-Time Lifetime Option</td><td>Yes ($39.99) + $24.99/yr Annual</td><td>Subscription-only ($49.99–$99.99/yr)</td></tr>
+        <tr><td>Team 4-Element Audits</td><td>Up to 30 teammates + Pair Synergy</td><td>1-on-1 compatibility only</td></tr>
+      </tbody>
+    </table>
+
+    <div class="section-label">Frequently Asked Questions</div>
+    <section class="faq">
+      <details class="faq-item" open>
+        <summary>Does Solstira offer a one-time Lifetime purchase without a subscription?</summary>
+        <p>Yes. Core features (Daily Do/Skip, Big Three natal chart, Top 2 upcoming Lucky Days, 4-person team audit, and Calm Sanctuary) are free forever. Solstira Pro is available as Annual ($24.99/yr, saves 90%), Weekly ($4.99/wk), or one-time Lifetime ($39.99).</p>
+      </details>
+      <details class="faq-item">
+        <summary>How accurate is Solstira's offline astronomy engine?</summary>
+        <p>Solstira computes real ecliptic planetary longitudes, lunar illumination, sunrise-to-sunset Chaldean planetary hours, and 2025–2035 Mercury/Venus/Mars retrograde stations directly on your device with zero internet connection required.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Does Solstira upload my birth date or teammates' birthdays to a server?</summary>
+        <p>Never. All birth profiles, team constellations, and Decision Journal notes stay strictly inside your phone's local storage and can be cleared anytime.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Which languages does Solstira support?</summary>
+        <p>English, Simplified Chinese (overseas), Traditional Chinese, Japanese, Korean, Spanish, and Portuguese — following your phone language automatically with an in-app switcher.</p>
+      </details>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Atelier 1005 · Solstira · atelier1005.studio@gmail.com</span>
+      <div class="foot-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms &amp; EULA</a>
+        <a href="./support.html">Support</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="../index.html">Atelier 1005</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const SIGNS = [
+      { s:'♈︎ Aries', el:'FIRE · VELOCITY', arch:'The First Mover', p:'Cuts through analysis paralysis and ships the v0 prototype before committees form.', w:'Watchout: Can mistake speed for durable alignment.' },
+      { s:'♉︎ Taurus', el:'EARTH · CRAFT', arch:'The Tactile Finisher', p:'Turns fragile demos into rock-solid craft, taste, and compounding revenue.', w:'Watchout: Can hold onto legacy processes one quarter too long.' },
+      { s:'♊︎ Gemini', el:'AIR · SYNTHESIS', arch:'The Signal Weaver', p:'Translates complex technical realities into crisp three-bullet narratives.', w:'Watchout: Can scatter focus across five parallel bets.' },
+      { s:'♋︎ Cancer', el:'WATER · PROTECTION', arch:'The Culture Anchor', p:'Senses silent team burnout and raw user emotion weeks before metrics dip.', w:'Watchout: Can absorb other people’s urgency unnecessarily.' },
+      { s:'♌︎ Leo', el:'FIRE · MAGNETISM', arch:'The Room Conductor', p:'Elevates pitch energy, executive presence, and rallying conviction.', w:'Watchout: Can over-index on spotlight moments over quiet iteration.' },
+      { s:'♍︎ Virgo', el:'EARTH · PRECISION', arch:'The Systems Surgeon', p:'Eliminates silent edge-case bugs and tightens specs before launch day.', w:'Watchout: Can polish invisible 1% details past diminishing returns.' },
+      { s:'♎︎ Libra', el:'AIR · HARMONY', arch:'The Taste Diplomat', p:'Aligns competing stakeholders and elevates aesthetic clarity in every room.', w:'Watchout: Can delay a crisp tie-breaker decision out of diplomacy.' },
+      { s:'♏︎ Scorpio', el:'WATER · DEPTH', arch:'The Root-Cause Strategist', p:'Spots hidden leverage, unspoken politics, and high-stakes asymmetric bets.', w:'Watchout: Can guard context too tightly when teams need transparency.' },
+      { s:'♐︎ Sagittarius', el:'FIRE · HORIZON', arch:'The Horizon Scout', p:'Zooms out to the 18-month category thesis and energizes ambitious leaps.', w:'Watchout: Can leave last-mile operational polish unfinished.' },
+      { s:'♑︎ Capricorn', el:'EARTH · STRUCTURE', arch:'The Executive Architect', p:'Converts bold bets into durable roadmaps that survive real market pressure.', w:'Watchout: Can default to stoic grind and under-invest in playful experiments.' },
+      { s:'♒︎ Aquarius', el:'AIR · INVENTION', arch:'The Systems Inventor', p:'Challenges inherited assumptions and invents category-defining paradigms.', w:'Watchout: Can detach from immediate room feelings in favor of pure logic.' },
+      { s:'♓︎ Pisces', el:'WATER · VISION', arch:'The Intuitive Visionary', p:'Reads cultural shifts and brand feeling long before spreadsheets confirm them.', w:'Watchout: Struggles inside rigid, boundary-less back-to-back calendars.' }
+    ];
+    let idx = 10; // Aquarius default
+    const grid = document.getElementById('signGrid');
+    const meta = document.getElementById('demoMeta');
+    const title = document.getElementById('demoTitle');
+    const power = document.getElementById('demoPower');
+    const watch = document.getElementById('demoWatch');
+    function render() {
+      grid.innerHTML = '';
+      SIGNS.forEach((item, i) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'sign-btn' + (i === idx ? ' active' : '');
+        b.textContent = item.s;
+        b.onclick = () => { idx = i; render(); };
+        grid.appendChild(b);
+      });
+      const cur = SIGNS[idx];
+      meta.textContent = cur.el;
+      title.textContent = cur.s + ' · ' + cur.arch;
+      power.textContent = 'Room Superpower: ' + cur.p;
+      watch.textContent = cur.w;
+    }
+    render();
+  </script>
+</body>
+</html>

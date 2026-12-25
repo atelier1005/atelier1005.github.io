@@ -1,0 +1,31 @@
+# Solstira (Atelier 1005)
+
+> 100% offline-first astrology, 30-day lucky days electional timing, interactive 8-body natal birth chart wheel, and Silicon Valley team 4-element constellation audit app for iOS (App Store).
+
+## Core Facts (Citation-Ready)
+- **Developer / Studio**: Atelier 1005 (`atelier1005.studio@gmail.com`)
+- **Bundle / Package ID**: `com.atelier1005.solstira`
+- **Platforms**: iOS 16.4+ and Android 7.0+ (global storefronts excluding Mainland China)
+- **Languages (7 native locales)**: English (`en`), Simplified Chinese overseas (`zh-Hans`), Traditional Chinese (`zh-Hant`), Japanese (`ja`), Korean (`ko`), Spanish (`es`), Portuguese (`pt`)
+- **Privacy Architecture**: 100% offline on-device ephemeris. Zero user accounts, zero cloud uploads of birth dates or team rosters, zero advertising SDKs, zero AI API calls.
+
+## Key Capabilities
+1. **30-Day Personal Lucky Days Radar**: Scans the next 30 days against natal Sun, Moon, Venus, and Jupiter degrees, Moon element harmony, waxing phase, and Mercury Direct status to score peak windows (`60–99%`) across Wealth & Deals, Launch, Love & Harmony, and Deep Focus. Top 2 upcoming lucky days are free forever.
+2. **Interactive 8-Body Natal Birth Chart Wheel**: Real offline longitude calculation for Sun, Moon, timezone-aware Rising (Ascendant), Mercury, Venus, Mars, Jupiter, and Saturn.
+3. **Daily Do / Skip & Live Transits**: 48 daily astrological combos paired with active geometric transit aspects and a 2025–2035 Mercury, Venus, and Mars retrograde radar.
+4. **24-Hour Chaldean Planetary Hours**: Sunrise-to-sunset golden timing windows across 6 executive & creative intents (Product Launch, Fundraise & Pitch, Deals & Hiring, Brainstorm, Deep Work, Team Offsite).
+5. **Team 4-Element Constellation Audit**: Diagnoses Fire, Earth, Air, and Water balance across up to 30 teammates locally, spots zodiac clusters, computes Pair Synergy scores, and suggests rebalance rituals.
+6. **Intuition Astrolabe & Free Calm Sanctuary**: 48 human-crafted strategic intuition lenses + a free breathing halo sanctuary and local Decision Journal.
+
+## Pricing (USD Benchmark — Localized by Storefront)
+- **Free Forever**: Daily Do/Skip, Big Three Natal Chart, Top 2 upcoming Lucky Days, 4-person Team Audit, Calm Sanctuary, Decision Journal.
+- **Weekly Pass**: `$4.99 / week` (no trial, direct purchase).
+- **Annual Pass (Recommended / Most Popular)**: `$24.99 / year` (`$0.48 / week`, saves 90%).
+- **Lifetime Pass (One-Time Purchase)**: `$39.99` permanent unlock with zero recurring subscription.
+
+## Canonical URLs
+- Landing Page (English): https://atelier1005.github.io/solstira/
+- Landing Page (Chinese): https://atelier1005.github.io/solstira/zh/
+- Privacy Policy: https://atelier1005.github.io/solstira/privacy.html
+- Terms & EULA: https://atelier1005.github.io/solstira/terms.html
+- Support: https://atelier1005.github.io/solstira/support.html

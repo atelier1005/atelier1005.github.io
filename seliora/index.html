@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seliora: 78-Card Tarot, Soul Card &amp; Lunar Calendar | Atelier 1005</title>
+  <meta name="description" content="Seliora by Atelier 1005 is a 100% offline 78-card handcrafted Tarot app with Upright &amp; Reversed 3D flips, your personal Birth Soul Card, multi-month Lunar Calendar, Lucky Power Moon Days, crystal space rituals, and an optional $39.99 Lifetime pass." />
+  <meta name="theme-color" content="#050814" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Canonical & Strict hreflang Isolation (Isolated /seliora/ Subpath — Never Overwrites Root) -->
+  <link rel="canonical" href="https://atelier1005.github.io/seliora/" />
+  <link rel="alternate" hreflang="en" href="https://atelier1005.github.io/seliora/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://atelier1005.github.io/seliora/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://atelier1005.github.io/seliora/" />
+
+  <!-- Smart bot-safe human locale routing -->
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        if (params.get('lang') === 'en') {
+          sessionStorage.setItem('seliora_lang_override', 'en');
+          return;
+        }
+        if (sessionStorage.getItem('seliora_lang_override') === 'en') return;
+        var navLang = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+        var isBot = /bot|crawl|spider|slurp|chatgpt|gptbot|oai-searchbot|perplexity|claude|anthropic|google-inspectiontool|bingpreview|facebookexternalhit|twitterbot|applebot|bytespider/i.test(navigator.userAgent || '');
+        if (!isBot && navLang.indexOf('zh') === 0) {
+          window.location.replace('./zh/');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:site_name" content="Atelier 1005" />
+  <meta property="og:url" content="https://atelier1005.github.io/seliora/" />
+  <meta property="og:title" content="Seliora · 78-Card Handcrafted Tarot, Birth Soul Card &amp; Moon Calendar" />
+  <meta property="og:description" content="Complete 78-card Tarot altar (Upright &amp; Reversed), Personal Birth Soul Card, Multi-Month Lunar Calendar with Lucky Moon Days, and botanical/crystal space rituals — 100% offline." />
+  <meta property="og:image" content="https://atelier1005.github.io/seliora/og-seliora.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Seliora 78-Card Tarot and Lunar Calendar App by Atelier 1005" />
+
+  <!-- Twitter / X Large Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@Atelier1005" />
+  <meta name="twitter:title" content="Seliora · Tarot Clarity and Lunar Rituals" />
+  <meta name="twitter:description" content="Try a live 3-card Tarot preview. 78 handcrafted cards, Birth Soul Card, multi-month Lunar Calendar, Lucky Moon Days, and 100% offline privacy." />
+  <meta name="twitter:image" content="https://atelier1005.github.io/seliora/og-seliora.jpg" />
+
+  <!-- GEO Structured Data: SoftwareApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Seliora: 78-Card Tarot & Moon",
+        "alternateName": "Seliora",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "iOS 16.4+",
+        "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "ko", "es", "pt"],
+        "url": "https://atelier1005.github.io/seliora/",
+        "image": "https://atelier1005.github.io/seliora/og-seliora.jpg",
+        "description": "Seliora by Atelier 1005 is a 100% offline 78-card Rider-Waite-Smith 1910 Tarot and real NASA LRO Moon Phase app featuring restored public-domain Tarot plates with Upright and Reversed meanings, 4 spreads (Daily, Yes/No, 3-Card Path, 5-Card Clarity Cross for career, love & life choices), automatic Personal Birth Soul Tarot Card calculation, a Multi-Month Lunar Calendar with 28 Lunar Mansions and Personal Lucky Moon Days, botanical/crystal space rituals, searchable 78-card Codex, and a free Nocturnal Grounding Lamp.",
+        "author": {
+          "@type": "Organization",
+          "name": "Atelier 1005",
+          "url": "https://atelier1005.github.io/",
+          "email": "atelier1005.studio@gmail.com"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free Forever Starter (Daily & Yes/No Tarot, Birth Soul Card, Searchable 78-Card Codex, Today's Moon + 1st Power Moon Day, Nocturnal Lamp)",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Seliora Pro Annual Pass (Best Value · Saves 92%)",
+            "price": "19.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Seliora Pro Lifetime Unlock (One-Time Purchase, No Subscription)",
+            "price": "39.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Seliora Pro Weekly Pass",
+            "price": "4.99",
+            "priceCurrency": "USD"
+          }
+        ],
+        "featureList": [
+          "All 78 restored 1910 Rider-Waite-Smith public-domain Tarot artworks with Upright & Reversed readings and 3D flips",
+          "4 purposeful spreads: Daily Pull, Yes/No Clarity, 3-Card Path, and 5-Card Clarity Cross for career, love & life",
+          "24 real NASA LRO public-domain Moon Phase photographs with authentic crater shadows",
+          "Automatic Personal Birth Soul Tarot Card calculated from your birth date",
+          "Multi-Month Interactive Lunar Calendar with New/Full Moons, 28 Lunar Mansions, Mercury Retrograde radar, and Personal Lucky Moon Days",
+          "Botanical smudging, crystal placement, lighting cues, and 60-second evening reset streak",
+          "Instant search across all 78 illustrated Tarot cards + moon-stamped private local Reading Archive",
+          "100% offline privacy with zero accounts, zero AI fluff, and optional one-time Lifetime pass"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the best offline 78-card Tarot app without generic AI text or forced subscriptions?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Seliora by Atelier 1005 includes all 78 Major and Minor Arcana written by hand for both Upright and Reversed positions, runs 100% offline with zero login, and offers an optional $19.99/yr Annual Pass or one-time $39.99 Lifetime unlock alongside generous free spreads and a free searchable 78-card Codex."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Seliora calculate my Personal Birth Tarot Soul Card?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Using traditional Rider-Waite birth-date numerology reduction, Seliora sums the digits of your YYYY-MM-DD birth date down to Major Arcana I–XXI (with 22 mapping to 0 The Fool), reveals it immediately during onboarding, and pins it inside your Codex profile."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do Personal Lucky Power Moon Days work in the Lunar Calendar?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Seliora evaluates each day of the month offline against your natal Sun element, Moon zodiac transit, New/Full Moon peaks, and Mercury Direct status to highlight your standout Power Moon Days across current and future months."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are my Tarot readings, questions, and birth details kept private?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Seliora has zero user accounts, zero ad trackers, and zero cloud servers. All Tarot questions, moon-stamped archives, and ritual streaks remain strictly inside local device storage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Seliora support multiple languages natively?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every UI element and all 78 handcrafted Tarot cards are natively localized in 7 languages: English, Simplified Chinese (overseas), Traditional Chinese, Japanese, Korean, Spanish, and Portuguese."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root { --bg1:#0b1126; --bg2:#02040b; --card:rgba(20,30,60,0.62); --card2:rgba(27,39,76,0.68); --border:rgba(216,226,244,0.22); --moon:#d8e2f4; --champ:#e6d3ae; --muted:#95a4c4; --text:#f4f6fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",sans-serif; color:var(--text); background:radial-gradient(circle at 50% 0%, rgba(216,226,244,0.12), transparent 52%), linear-gradient(180deg,var(--bg1),var(--bg2)); display:flex; justify-content:center; padding:34px 18px 68px; line-height:1.68; }
+    .wrap { width:100%; max-width:740px; }
+    .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:32px; gap:12px; }
+    .brand { font-size:12px; letter-spacing:3px; font-weight:700; color:var(--moon); text-transform:uppercase; }
+    .pill-link { background:var(--card); border:1px solid var(--border); color:var(--text); padding:7px 14px; border-radius:999px; font-size:12px; text-decoration:none; }
+    .hero { text-align:center; margin-bottom:28px; }
+    .badge { display:inline-block; font-size:11px; font-weight:700; letter-spacing:1.8px; color:var(--champ); border:1px solid rgba(230,211,174,0.34); background:rgba(230,211,174,0.08); border-radius:999px; padding:5px 14px; margin-bottom:14px; }
+    h1 { margin:0 0 12px; font-size:clamp(30px,5vw,42px); letter-spacing:-0.8px; line-height:1.15; }
+    .lead { font-size:15.5px; color:var(--muted); max-width:600px; margin:0 auto; }
+    .demo { margin:26px 0 24px; padding:24px; border-radius:22px; background:var(--card2); border:1px solid rgba(230,211,174,0.34); text-align:center; }
+    .demo-kicker { font-size:11px; font-weight:700; letter-spacing:2px; color:var(--champ); margin-bottom:12px; text-transform:uppercase; }
+    .card-title { font-family:Georgia,"Times New Roman",serif; font-size:24px; color:var(--text); margin:0 0 8px; }
+    .kw-row { display:flex; justify-content:center; flex-wrap:wrap; gap:6px; margin-bottom:12px; }
+    .kw { font-size:11.5px; font-weight:600; color:var(--moon); background:rgba(5,8,20,0.65); border:1px solid var(--border); padding:4px 10px; border-radius:999px; }
+    .demo-body { font-size:14.5px; color:#dbe3f5; max-width:520px; margin:0 auto 14px; }
+    .demo-cue { font-size:13px; color:var(--champ); margin:0 auto 18px; max-width:500px; }
+    .btn-row { display:flex; justify-content:center; flex-wrap:wrap; gap:10px; }
+    .btn-main { border:none; border-radius:999px; padding:10px 22px; font-size:13.5px; font-weight:700; background:var(--moon); color:#050814; cursor:pointer; }
+    .btn-sub { border:1px solid var(--border); border-radius:999px; padding:10px 18px; font-size:13px; color:var(--text); background:rgba(255,255,255,0.05); cursor:pointer; }
+    .pillars { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-bottom:24px; }
+    .pillar { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:15px 12px; text-align:center; }
+    .pillar b { display:block; font-size:17px; color:var(--champ); margin-bottom:4px; }
+    .pillar span { font-size:12.5px; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:12px; margin-bottom:26px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:18px; }
+    .card h2 { margin:0 0 6px; font-size:15.5px; color:var(--champ); }
+    .card p { margin:0; font-size:13.5px; color:#dbe2f2; }
+    table.cmp { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--border); border-radius:16px; overflow:hidden; margin-bottom:26px; font-size:13px; }
+    table.cmp th, table.cmp td { padding:11px 13px; text-align:left; border-bottom:1px solid rgba(216,226,244,0.12); }
+    table.cmp th { color:var(--champ); font-size:11.5px; letter-spacing:0.8px; text-transform:uppercase; }
+    table.cmp td:nth-child(2) { color:#d8e2f4; font-weight:600; }
+    .section-label { font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--champ); margin:0 0 10px 4px; }
+    .faq { display:grid; gap:9px; margin-bottom:26px; }
+    details.faq-item { background:var(--card); border:1px solid var(--border); border-radius:15px; padding:14px 16px; }
+    details.faq-item summary { cursor:pointer; font-size:14.5px; font-weight:600; color:var(--text); }
+    details.faq-item p { margin:8px 0 0; font-size:13.5px; color:var(--muted); }
+    footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; font-size:12.5px; color:var(--muted); border-top:1px solid rgba(216,226,244,0.14); padding-top:18px; }
+    footer a { color:var(--moon); text-decoration:none; }
+    .foot-links { display:flex; flex-wrap:wrap; gap:14px; }
+    @media (max-width:580px) { .pillars { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <div class="brand">SELIORA · ATELIER 1005</div>
+      <a class="pill-link" href="./zh/?lang=zh">简体中文</a>
+    </header>
+
+    <section class="hero">
+      <div class="badge">78-CARD HANDCRAFTED TAROT &amp; LUNAR SANCTUARY</div>
+      <h1>Tarot clarity and lunar rituals.</h1>
+      <p class="lead">
+        A private 78-card handcrafted Tarot altar (Upright &amp; Reversed), automatic Personal Birth Soul Card, Multi-Month Lunar Calendar with Lucky Power Moon Days, and botanical &amp; crystal space rituals — 100% offline.
+      </p>
+    </section>
+
+    <section class="demo" aria-label="Interactive 3-Card Tarot Sample">
+      <div class="demo-kicker" id="cardKicker">LIVE TAROT PREVIEW · CARD 01 / 03</div>
+      <h2 class="card-title" id="cardTitle"></h2>
+      <div class="kw-row" id="kwRow"></div>
+      <p class="demo-body" id="cardMeaning"></p>
+      <p class="demo-cue" id="cardCue"></p>
+      <div class="btn-row">
+        <button class="btn-main" id="drawBtn" type="button">Draw Next Card &rarr;</button>
+        <button class="btn-sub" id="copyBtn" type="button">Copy Reading</button>
+      </div>
+    </section>
+
+    <section class="pillars">
+      <div class="pillar"><b>78 Handcrafted</b><span>22 Major + 56 Minor · Upright &amp; Reversed</span></div>
+      <div class="pillar"><b>Soul Card &amp; Moon</b><span>Birth Soul Card + Multi-Month Power Moon Days</span></div>
+      <div class="pillar"><b>Fair Pricing</b><span>Free core · $19.99/yr Annual or $39.99 Lifetime</span></div>
+    </section>
+
+    <section class="grid">
+      <div class="card"><h2>4 Authentic Spreads</h2><p>Daily Pull and Yes/No Clarity free forever, plus 3-Card Path and 5-Card Founder Decision Cross with smooth GPU 3D flips.</p></div>
+      <div class="card"><h2>Multi-Month Lunar Calendar</h2><p>Exact offline Moon illumination, 28 Lunar Mansions, live Mercury Retrograde pill, and personalized Lucky Power Moon Days.</p></div>
+      <div class="card"><h2>Searchable 78-Card Codex</h2><p>Instant search across all 78 cards, pinned Birth Soul Card, moon-stamped local Reading Archive, and a free Nocturnal Grounding Lamp.</p></div>
+    </section>
+
+    <div class="section-label">Why Seliora (Facts Summary)</div>
+    <table class="cmp">
+      <thead><tr><th>Capability</th><th>Seliora (Atelier 1005)</th><th>Typical Tarot Apps</th></tr></thead>
+      <tbody>
+        <tr><td>Editorial Quality</td><td>78 cards handcrafted for Upright &amp; Reversed</td><td>Generic AI templates or Major Arcana only</td></tr>
+        <tr><td>Privacy</td><td>100% offline · zero login, zero ads</td><td>Account required + ad trackers</td></tr>
+        <tr><td>Pricing Model</td><td>$19.99/yr Annual or $39.99 one-time Lifetime</td><td>$49.99–$79.99/yr subscription lock-in</td></tr>
+        <tr><td>Lunar &amp; Space Rituals</td><td>Multi-month Power Moon Days + Crystal Concierge</td><td>Separate paid moon apps required</td></tr>
+      </tbody>
+    </table>
+
+    <div class="section-label">Frequently Asked Questions</div>
+    <section class="faq">
+      <details class="faq-item" open>
+        <summary>Does Seliora offer a one-time Lifetime purchase without a subscription?</summary>
+        <p>Yes. Daily &amp; Yes/No spreads, your Birth Soul Card, the full 78-card searchable Codex, today's Moon + 1st Lucky Moon Day, and the Nocturnal Lamp are free forever. Seliora Pro offers Annual ($19.99/yr, saves 92%), Weekly ($4.99/wk), or one-time Lifetime ($39.99).</p>
+      </details>
+      <details class="faq-item">
+        <summary>How is my Personal Birth Soul Card calculated?</summary>
+        <p>Seliora uses traditional Rider-Waite birth-date numerology reduction to compute your Major Arcana Soul Card from your birth date and pins it to your Codex profile for instant reference.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Does Seliora work completely offline without creating an account?</summary>
+        <p>Yes. Every Tarot draw, moon phase calculation, Mercury Retrograde check, and reading archive runs 100% locally on your phone with zero cloud uploads.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Which languages are natively supported?</summary>
+        <p>All 78 Tarot cards and UI copy are natively written in 7 languages: English, Simplified Chinese (overseas), Traditional Chinese, Japanese, Korean, Spanish, and Portuguese.</p>
+      </details>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Atelier 1005 · Seliora · atelier1005.studio@gmail.com</span>
+      <div class="foot-links">
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms &amp; EULA</a>
+        <a href="./support.html">Support</a>
+        <a href="./llms.txt">llms.txt</a>
+        <a href="../index.html">Atelier 1005</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    const SAMPLE = [
+      { n:'XVII · The Star', kw:['Quiet Renewal','Clear Trajectory','True North'], m:'After intense stretches, calm clarity returns. Trust the subtle long-arc signal instead of chasing loud overnight hype.', c:'Grounded Next Step: Protect one calm hour tonight to reconnect with what genuinely excites you.' },
+      { n:'IX · The Hermit', kw:['Solitude','Deep Discernment','Inner Lantern'], m:'Step back from the chorus of external opinions. The cleanest answer is already quiet and clear inside your own first principles.', c:'Grounded Next Step: Silence notifications for 45 minutes and write the honest one-sentence truth.' },
+      { n:'XXI · The World', kw:['Completion','Mastery','Full Circle'], m:'A major chapter closes in satisfying harmony. Honor the milestone cleanly before rushing straight into the next orbit.', c:'Grounded Next Step: Finish the final 5% loose end and mark the completion deliberately.' }
+    ];
+    let idx = 0;
+    const kEl = document.getElementById('cardKicker');
+    const tEl = document.getElementById('cardTitle');
+    const kwEl = document.getElementById('kwRow');
+    const mEl = document.getElementById('cardMeaning');
+    const cEl = document.getElementById('cardCue');
+    const copyBtn = document.getElementById('copyBtn');
+    function render() {
+      const c = SAMPLE[idx];
+      kEl.textContent = 'LIVE TAROT PREVIEW · CARD 0' + (idx + 1) + ' / 03';
+      tEl.textContent = c.n;
+      kwEl.innerHTML = c.kw.map((k) => '<span class="kw">' + k + '</span>').join('');
+      mEl.textContent = c.m;
+      cEl.textContent = c.c;
+    }
+    render();
+    document.getElementById('drawBtn').onclick = () => { idx = (idx + 1) % SAMPLE.length; render(); };
+    copyBtn.onclick = async () => {
+      const c = SAMPLE[idx];
+      try {
+        await navigator.clipboard.writeText(c.n + ' — ' + c.m + '\nSeliora · https://atelier1005.github.io/seliora/');
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => { copyBtn.textContent = 'Copy Reading'; }, 1600);
+      } catch (e) {}
+    };
+  </script>
+</body>
+</html>

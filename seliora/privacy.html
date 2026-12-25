@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy · Seliora | Atelier 1005</title>
+  <style>
+    :root { --bg1:#0b1126; --bg2:#02040b; --card:rgba(20,30,60,0.58); --border:rgba(216,226,244,0.20); --text:#f4f6fb; --muted:#95a4c4; --moon:#d8e2f4; --champ:#e6d3ae; }
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",sans-serif;color:var(--text);background:linear-gradient(180deg,var(--bg1),var(--bg2));display:flex;justify-content:center;padding:32px 20px 64px;line-height:1.75}
+    .wrap{width:100%;max-width:720px}
+    .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+    .back{color:var(--moon);text-decoration:none;font-size:13px}
+    .lang-btn{background:var(--card);border:1px solid var(--border);color:var(--text);padding:6px 14px;border-radius:999px;font-size:12px;cursor:pointer}
+    article{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:28px 26px}
+    h1{margin:0 0 6px;font-size:26px}
+    .updated{font-size:12px;color:var(--muted);margin-bottom:20px}
+    h2{font-size:17px;color:var(--champ);margin:22px 0 8px}
+    p,li{font-size:14px;color:#dfe5f2}
+    ul{padding-left:20px}
+    [data-lang="zh"]{display:none}
+    body.zh [data-lang="en"]{display:none}
+    body.zh [data-lang="zh"]{display:block}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <a class="back" href="./index.html">&larr; Seliora · Atelier 1005</a>
+      <button class="lang-btn" id="langToggle" type="button">中文 / EN</button>
+    </div>
+    <article data-lang="en">
+      <h1>Privacy Policy — Seliora</h1>
+      <div class="updated">Effective Date: December 24, 2026</div>
+      <p>Seliora (published by Atelier 1005) is built as a private offline Tarot and lunar sanctuary. We operate zero user accounts, zero cloud sync servers, and zero third-party AI APIs.</p>
+      <h2>1. Local-Only Device Storage</h2>
+      <ul>
+        <li>Your optional name, birth date, and Sun/Moon profile</li>
+        <li>Your archived Tarot readings, personal questions, and lunar space ritual streaks</li>
+        <li>App language, OLED dim mode, haptics, and optional local daily Tarot reminder</li>
+      </ul>
+      <h2>2. In-App Purchases</h2>
+      <p>Seliora Pro passes are processed exclusively through Apple App Store or Google Play Billing via RevenueCat anonymous entitlement validation. We never receive your billing details.</p>
+      <h2>3. Zero Ads &amp; Zero Tracking</h2>
+      <p>Seliora contains no third-party advertising SDKs, no behavioral trackers, and requests no location permissions.</p>
+      <h2>4. Deleting Your Data</h2>
+      <p>Open <strong>Codex &rarr; Reset Local Data</strong> inside Seliora to clear all saved logs and streaks immediately, or uninstall the app.</p>
+      <h2>5. Contact</h2>
+      <p>Support email: <a href="mailto:atelier1005.studio@gmail.com" style="color:#d8e2f4"><strong>atelier1005.studio@gmail.com</strong></a>.</p>
+    </article>
+    <article data-lang="zh">
+      <h1>隐私政策 — Seliora</h1>
+      <div class="updated">生效日期：2026 年 12 月 24 日</div>
+      <p>Seliora（Atelier 1005 出品）是一款 100% 纯离线运行的私密塔罗与月相空间伴侣。我们不设账号、不设云端数据库，也不上传您的任何抽牌与提问记录。</p>
+      <h2>一、仅保存在您本机的数据</h2>
+      <ul>
+        <li>您的可选昵称、出生日期与太阳/月亮档案</li>
+        <li>您的塔罗抽牌复盘档案、提问记录与月相微仪式打卡</li>
+        <li>语言偏好、OLED 护眼、触感与可选本地早间抽牌提醒</li>
+      </ul>
+      <h2>二、应用内购买校验</h2>
+      <p>Seliora Pro 会员通过 Apple App Store / Google Play 官方渠道完成，仅由 RevenueCat 匿名校验有效权益与恢复购买。</p>
+      <h2>三、无广告、无追踪</h2>
+      <p>Seliora 不含任何广告 SDK、跨应用追踪或定位权限。</p>
+      <h2>四、删除数据与联系</h2>
+      <p>随时可在 <strong>图鉴与设置 &rarr; 重置本地数据</strong> 清空全部记录。支持邮箱：<a href="mailto:atelier1005.studio@gmail.com" style="color:#d8e2f4"><strong>atelier1005.studio@gmail.com</strong></a>。</p>
+    </article>
+  </main>
+  <script>document.getElementById('langToggle').onclick=function(){document.body.classList.toggle('zh');};</script>
+</body>
+</html>
